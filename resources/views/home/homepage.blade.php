@@ -132,7 +132,7 @@
 <!-- ============================================================
      STATS COUNTER  (NEW  moved up for immediate impact)
      ============================================================ -->
-<section class="bk-stats-band">
+<!-- <section class="bk-stats-band">
   <div class="bk-wrap">
     <div class="bk-stats-grid">
       <div class="bk-stat-item sr">
@@ -157,7 +157,7 @@
       </div>
     </div>
   </div>
-</section>
+</section> -->
 
 <!-- ============================================================
      ABOUT / WHY CHOOSE US  (moved up  builds trust early)
