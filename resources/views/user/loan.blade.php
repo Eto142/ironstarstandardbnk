@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Banner -->
@@ -8,7 +8,7 @@
             <p class="text-muted small mb-0">Apply for quick low-interest personal and business loans directly into your account balance.</p>
         </div>
         <div>
-            <button type="button" class="btn btn-primary rounded-pill px-4 py-2.5 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;" data-bs-toggle="modal" data-bs-target="#loanModal">
+            <button type="button" class="btn btn-primary rounded-pill px-4 py-2.5 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;" data-bs-toggle="modal" data-bs-target="#loanModal">
                 <i class="fas fa-hand-holding-usd"></i> Request Instant Loan
             </button>
         </div>
@@ -154,7 +154,7 @@
                     </div>
 
                     <div class="d-grid gap-2">
-                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%); border: none;">
+                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); border: none;">
                             <i class="fas fa-paper-plane me-1.5"></i> Submit Loan Request
                         </button>
                         <button type="button" class="btn btn-light fw-bold text-muted py-2.5" data-bs-dismiss="modal">Cancel</button>

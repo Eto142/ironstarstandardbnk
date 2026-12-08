@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Banner -->
@@ -23,10 +23,10 @@
         <div class="col-lg-8 col-xl-7">
             <div class="card border-0 shadow-lg rounded-4 overflow-hidden bg-white mb-4">
                 <!-- Card Header -->
-                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%);">
+                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%);">
                     <div class="d-flex justify-content-between align-items-center text-white">
                         <div>
-                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(0, 169, 164, 0.2); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4);">
+                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(30, 64, 175, 0.2); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4);">
                                 <i class="fas fa-bolt me-1"></i> Express PayPal Transfer
                             </span>
                             <h4 class="fw-extrabold mb-0 text-white">PayPal Withdrawal Form</h4>
@@ -36,7 +36,7 @@
                 </div>
 
                 <div class="card-body p-4 p-md-5">
-                    <div class="alert alert-info border-0 rounded-3 d-flex align-items-start gap-3 p-3.5 mb-4" style="background: rgba(2, 132, 199, 0.08); color: #0284c7;">
+                    <div class="alert alert-info border-0 rounded-3 d-flex align-items-start gap-3 p-3.5 mb-4" style="background: rgba(37, 99, 235, 0.08); color: #2563eb;">
                         <i class="fas fa-info-circle fs-4 mt-0.5"></i>
                         <div class="small">
                             <strong>Notice:</strong> Please double-check your PayPal email address. Transferred funds will be credited to your linked PayPal wallet upon approval.
@@ -67,7 +67,7 @@
                                 </div>
                             </div>
 
-                            <button type="button" id="proceedPayPal" class="btn btn-primary btn-lg w-100 rounded-3 fw-bold py-3 text-white shadow-sm" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%); border: none;">
+                            <button type="button" id="proceedPayPal" class="btn btn-primary btn-lg w-100 rounded-3 fw-bold py-3 text-white shadow-sm" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); border: none;">
                                 <i class="fas fa-paper-plane me-2"></i> Proceed to Security PIN Verification
                             </button>
                         </div>

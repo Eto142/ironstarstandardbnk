@@ -29,22 +29,35 @@
 
 <!-- Preloader -->
 <div class="bk-preloader" id="bkPreloader">
-  <div class="bk-pl-orb bk-pl-orb--a"></div>
-  <div class="bk-pl-orb bk-pl-orb--b"></div>
+  <!-- Background geometric shapes -->
+  <div class="bk-pl-geo bk-pl-geo--1"></div>
+  <div class="bk-pl-geo bk-pl-geo--2"></div>
+  <div class="bk-pl-geo bk-pl-geo--3"></div>
+  <div class="bk-pl-geo bk-pl-geo--4"></div>
+
   <div class="bk-pl-body">
+    <!-- Logo + pulse ring -->
     <div class="bk-pl-logo-wrap">
-      <span class="bk-pl-spin"></span>
+      <div class="bk-pl-ring bk-pl-ring--1"></div>
+      <div class="bk-pl-ring bk-pl-ring--2"></div>
       <div class="bk-pl-logo-box">
         <img src="{{ asset('home/asset/img/logo.png') }}" alt="Ironstar standard bnk">
       </div>
     </div>
-    <div class="bk-pl-progress">
-      <div class="bk-pl-progress-fill" id="bkPlFill"></div>
+
+    <!-- Bank name -->
+    <div class="bk-pl-brand">
+      <span class="bk-pl-brand-name">Ironstar Standard</span>
+      <span class="bk-pl-brand-tag">BANK</span>
     </div>
-    <div class="bk-pl-foot">
-      <span class="bk-pl-pct" id="bkPlPct">0%</span>
-      <span class="bk-pl-msg">Securing your connection<span class="bk-pl-dots"><i class="d1"></i><i class="d2"></i><i class="d3"></i></span></span>
+
+    <!-- Thin progress line -->
+    <div class="bk-pl-bar">
+      <div class="bk-pl-bar-fill" id="bkPlFill"></div>
     </div>
+
+    <!-- Status text -->
+    <p class="bk-pl-status" id="bkPlPct">Establishing secure connection…</p>
   </div>
 </div>
 

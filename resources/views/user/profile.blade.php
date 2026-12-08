@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Banner -->
@@ -8,7 +8,7 @@
             <p class="text-muted small mb-0">Manage your personal credentials, contact info, security settings, and KYC identity verification.</p>
         </div>
         <div>
-            <button type="button" class="btn btn-primary rounded-pill px-3.5 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;" data-bs-toggle="modal" data-bs-target="#kycModal">
+            <button type="button" class="btn btn-primary rounded-pill px-3.5 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;" data-bs-toggle="modal" data-bs-target="#kycModal">
                 <i class="fas fa-id-card"></i> KYC Verification Portal
             </button>
         </div>
@@ -30,7 +30,7 @@
 
     <!-- User Profile Header Card -->
     <div class="card border-0 shadow-lg rounded-4 overflow-hidden mb-4 bg-white">
-        <div class="p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%); min-height: 140px; position: relative;">
+        <div class="p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%); min-height: 140px; position: relative;">
             <div style="position: absolute; right: 20px; bottom: 10px; color: rgba(255,255,255,0.05); font-size: 3rem; font-weight: 900; pointer-events: none;">PROFILE</div>
         </div>
 
@@ -174,7 +174,7 @@
                         </div>
 
                         <div class="mt-4 text-end">
-                            <button type="submit" class="btn btn-primary rounded-3 px-4 py-2.5 fw-bold" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;">
+                            <button type="submit" class="btn btn-primary rounded-3 px-4 py-2.5 fw-bold" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;">
                                 <i class="fas fa-save me-1.5"></i> Save Profile Details
                             </button>
                         </div>
@@ -248,7 +248,7 @@
                     </div>
 
                     <div class="d-grid gap-2">
-                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%); border: none;">
+                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); border: none;">
                             <i class="fas fa-upload me-1.5"></i> Submit Documents for Verification
                         </button>
                         <button type="button" class="btn btn-light fw-bold text-muted py-2.5" data-bs-dismiss="modal">Cancel</button>

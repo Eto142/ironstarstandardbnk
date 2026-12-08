@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -17,10 +17,10 @@
 
 <style>
 :root {
-  --primary: #00a9a4;
-  --primary-dark: #007875;
-  --primary-light: #20c9c3;
-  --accent: #0284c7;
+  --primary: #1e40af;
+  --primary-dark: #1e3a8a;
+  --primary-light: #3b82f6;
+  --accent: #2563eb;
   --navy: #0f172a;
   --navy-dark: #082f49;
   --txt: #0f172a;
@@ -64,7 +64,7 @@ body {
   gap: 6px;
   padding: 8px 18px;
   border-radius: 10px;
-  border: 1.5px solid rgba(0,169,164,.35);
+  border: 1.5px solid rgba(30, 64, 175,.35);
   transition: all .25s ease;
 }
 .auth-header-action:hover {
@@ -178,12 +178,12 @@ body {
   outline: none;
   background: #fff;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(0,169,164,.14);
+  box-shadow: 0 0 0 3px rgba(30, 64, 175,.14);
 }
 
 select.form-control {
   appearance: none;
-  background-image: url("data:image/svg+xml;utf8,<svg fill='%2300a9a4' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%231e40af' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
   background-repeat: no-repeat;
   background-position: right 12px center;
   background-size: 16px;
@@ -217,7 +217,7 @@ select.form-control {
   transition: all .25s ease;
   position: relative;
 }
-.upload-box:hover { border-color: var(--primary); background: rgba(0,169,164,.04); }
+.upload-box:hover { border-color: var(--primary); background: rgba(30, 64, 175,.04); }
 .upload-icon { font-size: 38px; color: var(--primary); margin-bottom: 10px; }
 .upload-box p { font-size: 13.5px; color: var(--txt-muted); margin-bottom: 12px; }
 .upload-file-btn {
@@ -257,8 +257,8 @@ select.form-control {
 }
 .btn-wiz-prev { background: #e2e8f0; color: var(--txt); }
 .btn-wiz-prev:hover { background: #cbd5e1; }
-.btn-wiz-next { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; box-shadow: 0 4px 14px rgba(0,169,164,.30); }
-.btn-wiz-next:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0,169,164,.40); }
+.btn-wiz-next { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; box-shadow: 0 4px 14px rgba(30, 64, 175,.30); }
+.btn-wiz-next:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(30, 64, 175,.40); }
 
 .btn-spinner {
   display: none;

@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Banner -->
@@ -31,10 +31,10 @@
         <!-- Deposit Options -->
         <div class="col-lg-8">
             <div class="card border-0 shadow-lg rounded-4 overflow-hidden mb-4 bg-white">
-                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #004d4a 0%, #007875 45%, #009691 85%, #00a9a4 100%);">
+                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e3a8a 45%, #2563eb 85%, #1e40af 100%);">
                     <div class="d-flex justify-content-between align-items-center text-white">
                         <div>
-                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(0, 169, 164, 0.2); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4);">
+                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(30, 64, 175, 0.2); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4);">
                                 <i class="fas fa-wallet me-1"></i> Instant Deposit Gateway
                             </span>
                             <h4 class="fw-extrabold mb-0 text-white">Mobile Check Deposit</h4>
@@ -54,7 +54,7 @@
                         <div class="col-md-8">
                             <h5 class="fw-bold text-dark mb-2">Deposit Checks Remotely</h5>
                             <p class="text-muted small mb-3">Snap and upload front & back images of your certified bank check or paycheck for quick clearing into your account.</p>
-                            <button type="button" class="btn btn-primary rounded-3 px-4 py-2.5 fw-bold shadow-sm" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;" data-bs-toggle="modal" data-bs-target="#fiatModalIndex">
+                            <button type="button" class="btn btn-primary rounded-3 px-4 py-2.5 fw-bold shadow-sm" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;" data-bs-toggle="modal" data-bs-target="#fiatModalIndex">
                                 <i class="fas fa-camera me-2"></i> Start Mobile Check Deposit
                             </button>
                         </div>
@@ -126,7 +126,7 @@
                     </div>
 
                     <div class="d-grid gap-2">
-                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%); border: none;">
+                        <button type="submit" class="btn btn-primary btn-lg fw-bold rounded-3 py-2.5" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); border: none;">
                             <i class="fas fa-paper-plane me-1.5"></i> Submit Check Deposit
                         </button>
                         <button type="button" class="btn btn-light fw-bold text-muted py-2.5" data-bs-dismiss="modal">Cancel</button>

@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <div class="row justify-content-center">
@@ -6,7 +6,7 @@
             @foreach($invoice as $item)
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden bg-white mb-4" id="printableReceipt">
                     <!-- Bank Official Header -->
-                    <div class="card-header p-4 p-md-5 border-0 text-white position-relative" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%);">
+                    <div class="card-header p-4 p-md-5 border-0 text-white position-relative" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%);">
                         <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 position-relative z-1">
                             <div>
                                 <div class="d-flex align-items-center gap-2 mb-2">
@@ -42,7 +42,7 @@
                         <!-- Amount Display -->
                         <div class="p-4 rounded-4 bg-light border text-center mb-4">
                             <span class="text-muted small text-uppercase font-monospace d-block mb-1">Total Transaction Amount</span>
-                            <h1 class="display-5 fw-extrabold text-dark font-monospace mb-0" style="color: #00a9a4 !important;">
+                            <h1 class="display-5 fw-extrabold text-dark font-monospace mb-0" style="color: #1e40af !important;">
                                 {{ Auth::user()->currency }}{{ number_format($item->amount, 2) }}
                             </h1>
                         </div>
@@ -73,7 +73,7 @@
                                 <i class="fas fa-shield-check text-success fs-2"></i>
                                 <div>
                                     <div class="fw-bold text-dark small">Digitally Encrypted & Verified</div>
-                                    <div class="text-muted small">Top Saver Trust Bank Digital Signature Secured</div>
+                                    <div class="text-muted small">Iron Star Standard Bank Digital Signature Secured</div>
                                 </div>
                             </div>
                             <div class="text-end">
@@ -90,3 +90,4 @@
 </div>
 
 @include('user.footer')
+

@@ -1,14 +1,14 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Page Banner -->
     <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
         <div>
             <h3 class="fw-extrabold text-dark mb-1">Virtual & Physical Cards</h3>
-            <p class="text-muted small mb-0">Manage your Top Saver Trust Bank debit cards, security limits, and instant delivery requests.</p>
+            <p class="text-muted small mb-0">Manage your Iron Star Standard Bank debit cards, security limits, and instant delivery requests.</p>
         </div>
         <div>
-            <button type="button" class="btn btn-primary rounded-pill px-3.5 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;" data-bs-toggle="modal" data-bs-target="#requestFormModal">
+            <button type="button" class="btn btn-primary rounded-pill px-3.5 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;" data-bs-toggle="modal" data-bs-target="#requestFormModal">
                 <i class="fas fa-plus-circle"></i> Request Card Delivery
             </button>
         </div>
@@ -46,10 +46,10 @@
                     </div>
                 @else
                     <!-- Ultra-Premium Debit Card Visual (Interactive Flip/Reveal) -->
-                    <div class="card border-0 shadow-lg rounded-4 text-white p-4 overflow-hidden mb-4 position-relative" style="background: linear-gradient(135deg, #004d4a 0%, #007875 45%, #009691 85%, #00a9a4 100%); min-height: 260px; border: 1px solid rgba(255,255,255,0.2) !important; box-shadow: 0 20px 40px -10px rgba(0, 169, 164, 0.3) !important;">
+                    <div class="card border-0 shadow-lg rounded-4 text-white p-4 overflow-hidden mb-4 position-relative" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e3a8a 45%, #2563eb 85%, #1e40af 100%); min-height: 260px; border: 1px solid rgba(255,255,255,0.2) !important; box-shadow: 0 20px 40px -10px rgba(30, 64, 175, 0.3) !important;">
                         <!-- Ambient Glows -->
-                        <div style="position: absolute; right: -40px; top: -40px; width: 200px; height: 200px; background: rgba(0, 169, 164, 0.35); filter: blur(50px); border-radius: 50%; pointer-events: none;"></div>
-                        <div style="position: absolute; left: -40px; bottom: -40px; width: 180px; height: 180px; background: rgba(2, 132, 199, 0.25); filter: blur(45px); border-radius: 50%; pointer-events: none;"></div>
+                        <div style="position: absolute; right: -40px; top: -40px; width: 200px; height: 200px; background: rgba(30, 64, 175, 0.35); filter: blur(50px); border-radius: 50%; pointer-events: none;"></div>
+                        <div style="position: absolute; left: -40px; bottom: -40px; width: 180px; height: 180px; background: rgba(37, 99, 235, 0.25); filter: blur(45px); border-radius: 50%; pointer-events: none;"></div>
 
                         <div class="d-flex justify-content-between align-items-center position-relative z-1 mb-4">
                             <div class="d-flex align-items-center gap-2">
@@ -116,7 +116,7 @@
                     </div>
                     <h5 class="fw-bold text-dark mb-2">No Active Card Found</h5>
                     <p class="text-muted small mb-4">You do not have any physical or virtual card attached to your account yet.</p>
-                    <a href="{{ route('user.cards.request.card', Auth::user()->id) }}" class="btn btn-primary rounded-pill px-4 py-2.5 fw-bold mx-auto" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;">
+                    <a href="{{ route('user.cards.request.card', Auth::user()->id) }}" class="btn btn-primary rounded-pill px-4 py-2.5 fw-bold mx-auto" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;">
                         <i class="fas fa-plus-circle me-1.5"></i> Request New Card Now
                     </a>
                 </div>
@@ -240,7 +240,7 @@
             </div>
             <div class="modal-footer p-3 bg-light">
                 <button type="button" class="btn btn-light fw-bold text-muted px-4" data-bs-dismiss="modal">Close</button>
-                <button type="submit" class="btn btn-primary fw-bold px-4 rounded-3" form="requestForm" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none;">Submit Request</button>
+                <button type="submit" class="btn btn-primary fw-bold px-4 rounded-3" form="requestForm" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none;">Submit Request</button>
             </div>
         </div>
     </div>

@@ -62,7 +62,7 @@
 <section class="bk-page-section--alt">
   <div class="bk-wrap">
     <div class="bk-section-top">
-      <span class="bk-label">Why Topsavers</span>
+      <span class="bk-label">Why IRONSTAR STANDARD BANK</span>
       <h2 class="bk-title">Why Choose Ironstar standard bnk?</h2>
     </div>
     <div class="bk-page-grid-4">

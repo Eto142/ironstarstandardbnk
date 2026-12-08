@@ -1,14 +1,14 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <div class="row justify-content-center">
         <div class="col-lg-9 col-xl-8">
             <div class="card border-0 shadow-lg rounded-4 overflow-hidden" style="background: #ffffff;">
                 <!-- Card Header -->
-                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%); position: relative;">
+                <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%); position: relative;">
                     <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 text-white position-relative z-1">
                         <div>
-                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(0, 169, 164, 0.2); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4); font-size: 0.78rem;">
+                            <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(30, 64, 175, 0.2); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4); font-size: 0.78rem;">
                                 <i class="fas fa-paper-plane me-1"></i> Wire & Transfer Portal
                             </span>
                             <h4 class="fw-extrabold mb-1 text-white">Transfer Funds</h4>
@@ -104,7 +104,7 @@
                         </div>
 
                         <div class="mt-4 pt-3 border-top">
-                            <button type="button" class="btn btn-lg w-100 rounded-3 text-white fw-bold shadow-sm py-3" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%); border: none;" data-bs-toggle="modal" data-bs-target="#otpModal">
+                            <button type="button" class="btn btn-lg w-100 rounded-3 text-white fw-bold shadow-sm py-3" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); border: none;" data-bs-toggle="modal" data-bs-target="#otpModal">
                                 <i class="fas fa-paper-plane me-2"></i> Review & Authorize Transfer
                             </button>
                         </div>
@@ -148,3 +148,4 @@
 </div>
 
 @include('user.footer')
+

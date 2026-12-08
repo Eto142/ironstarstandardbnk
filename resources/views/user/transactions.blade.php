@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <div class="container-fluid px-3 px-md-4 py-4">
     <!-- Header Banner -->
@@ -17,10 +17,10 @@
     <!-- Main Transaction Table Card -->
     <div class="card border-0 shadow-lg rounded-4 overflow-hidden bg-white mb-4">
         <!-- Card Header -->
-        <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%);">
+        <div class="card-header border-0 p-4" style="background: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%);">
             <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 text-white">
                 <div>
-                    <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(0, 169, 164, 0.2); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4);">
+                    <span class="badge rounded-pill px-3 py-1.5 mb-2 font-monospace" style="background: rgba(30, 64, 175, 0.2); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4);">
                         <i class="fas fa-list me-1"></i> Real-time Ledger
                     </span>
                     <h4 class="fw-extrabold mb-0 text-white">All Account Activity</h4>
@@ -49,7 +49,7 @@
                             <tr>
                                 <td class="ps-4">
                                     <div class="d-flex align-items-center gap-2.5">
-                                        <div class="rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 38px; height: 38px; background: rgba(0, 169, 164, 0.1); color: #00a9a4;">
+                                        <div class="rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 38px; height: 38px; background: rgba(30, 64, 175, 0.1); color: #1e40af;">
                                             @if(str_contains(strtolower($details->transaction_type ?? ''), 'deposit'))
                                                 <i class="fas fa-arrow-down text-success"></i>
                                             @elseif(str_contains(strtolower($details->transaction_type ?? ''), 'transfer') || str_contains(strtolower($details->transaction_type ?? ''), 'wire'))
@@ -123,3 +123,4 @@
         }
     });
 </script>
+

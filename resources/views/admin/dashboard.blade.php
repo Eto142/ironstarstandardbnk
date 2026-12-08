@@ -1,4 +1,4 @@
-@include('admin.header')
+﻿@include('admin.header')
 
 <div class="main-content p-3 p-md-4" id="mainContent">
     <!-- Page Header -->
@@ -26,10 +26,10 @@
     <div class="row g-4 mb-4">
         <!-- Total Users Card -->
         <div class="col-12 col-sm-6 col-lg-3">
-            <div class="card border-0 shadow-sm rounded-4 bg-white p-4 h-100 position-relative overflow-hidden" style="border-left: 4px solid #00a9a4 !important;">
+            <div class="card border-0 shadow-sm rounded-4 bg-white p-4 h-100 position-relative overflow-hidden" style="border-left: 4px solid #1e40af !important;">
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <span class="text-muted small fw-bold text-uppercase tracking-wider">Total Registered Users</span>
-                    <div class="p-2.5 rounded-3" style="background: rgba(0, 169, 164, 0.12); color: #00a9a4;">
+                    <div class="p-2.5 rounded-3" style="background: rgba(30, 64, 175, 0.12); color: #1e40af;">
                         <i class="fas fa-users fs-5"></i>
                     </div>
                 </div>
@@ -56,7 +56,7 @@
 
         <!-- Total Transfers Card -->
         <div class="col-12 col-sm-6 col-lg-3">
-            <div class="card border-0 shadow-sm rounded-4 bg-white p-4 h-100 position-relative overflow-hidden" style="border-left: 4px solid #0284c7 !important;">
+            <div class="card border-0 shadow-sm rounded-4 bg-white p-4 h-100 position-relative overflow-hidden" style="border-left: 4px solid #2563eb !important;">
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <span class="text-muted small fw-bold text-uppercase tracking-wider">Total Wire Transfers</span>
                     <div class="p-2.5 rounded-3 bg-info bg-opacity-10 text-info">

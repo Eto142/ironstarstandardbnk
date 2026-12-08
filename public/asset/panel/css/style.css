@@ -1,4 +1,4 @@
-@charset "UTF-8";
+﻿@charset "UTF-8";
 @import url("src/bootstrap/bootstrap.min.css");
 @import url("src/splide/splide.min.css");
 @import url("https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css");
@@ -19,7 +19,7 @@ body {
 }
 
 a {
-  color: #00a9a4;
+  color: #1e40af;
   outline: 0 !important;
   text-decoration: none;
 }
@@ -28,7 +28,7 @@ a:hover,
 a:active,
 a:focus {
   outline: 0 !important;
-  color: #00a9a4;
+  color: #1e40af;
   text-decoration: none;
 }
 
@@ -99,7 +99,7 @@ a:focus {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  color: #00a9a4;
+  color: #1e40af;
   position: relative;
 }
 
@@ -155,7 +155,7 @@ a:focus {
 }
 
 .appHeader.bg-primary:before {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
 }
 
 .appHeader.bg-secondary:before {
@@ -279,7 +279,7 @@ a:focus {
   align-items: center;
   justify-content: center;
   border-radius: 200px;
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .appBottomMenu .item .action-button.large {
@@ -309,13 +309,13 @@ a:focus {
 }
 
 .appBottomMenu .item.active:before {
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .appBottomMenu .item.active .icon,
 .appBottomMenu .item.active ion-icon,
 .appBottomMenu .item.active strong {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
   font-weight: 500;
 }
 
@@ -493,7 +493,7 @@ a:focus {
 
 .sidebar-balance {
   padding: 6px 16px;
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .sidebar-balance .listview-title {
@@ -517,7 +517,7 @@ a:focus {
   align-items: flex-start;
   justify-content: space-between;
   padding: 0px 16px 10px 16px;
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .action-group .action-button {
@@ -1183,7 +1183,7 @@ blockquote.blockquote .blockquote-footer {
   right: 0;
   bottom: 0;
   z-index: 99999;
-  background: #00a9a4;
+  background: #1e40af;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1230,7 +1230,7 @@ body.animationGoBack:after {
   top: 0;
   bottom: 0;
   width: 100%;
-  background-color: #00a9a4;
+  background-color: #1e40af;
   background-image: url("../img/loading-icon.png");
   background-repeat: no-repeat;
   background-size: 42px auto;
@@ -1266,7 +1266,7 @@ body.animationGoBack:after {
 
 .badge-primary,
 a.badge-primary {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
 }
 
 .badge-secondary,
@@ -1521,7 +1521,7 @@ a.badge-dark {
 
 .image-listview>li .item .icon-box.transparent {
   font-size: 28px;
-  color: #00a9a4;
+  color: #1e40af;
 }
 
 .image-listview>li .item .in {
@@ -1831,8 +1831,8 @@ a.badge-dark {
 }
 
 .btn-primary {
-  background: #00a9a4 !important;
-  border-color: #00a9a4 !important;
+  background: #1e40af !important;
+  border-color: #1e40af !important;
   color: #FFFFFF !important;
 }
 
@@ -1840,14 +1840,14 @@ a.badge-dark {
 .btn-primary:focus,
 .btn-primary:active,
 .btn-primary.active {
-  background: #00a9a4 !important;
-  border-color: #00a9a4 !important;
+  background: #1e40af !important;
+  border-color: #1e40af !important;
 }
 
 .btn-primary.disabled,
 .btn-primary:disabled {
-  background: #00a9a4;
-  border-color: #00a9a4;
+  background: #1e40af;
+  border-color: #1e40af;
   opacity: 0.5;
 }
 
@@ -1937,7 +1937,7 @@ a.badge-dark {
 }
 
 .btn-link {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
 }
 
 .btn-info {
@@ -2006,28 +2006,28 @@ a.badge-dark {
 
 .btn-outline-primary {
   background: transparent;
-  border-color: #00a9a4;
-  color: #00a9a4;
+  border-color: #1e40af;
+  color: #1e40af;
   transition: 0.2s all;
 }
 
 .btn-outline-primary:hover,
 .btn-outline-primary:active {
   background: rgba(98, 54, 255, 0.15) !important;
-  border-color: #00a9a4 !important;
-  color: #00a9a4 !important;
+  border-color: #1e40af !important;
+  color: #1e40af !important;
 }
 
 .btn-outline-primary.active {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
   color: #FFF !important;
-  border-color: #00a9a4 !important;
+  border-color: #1e40af !important;
 }
 
 .btn-outline-primary.disabled,
 .btn-outline-primary:disabled {
-  color: #00a9a4 !important;
-  border-color: #00a9a4 !important;
+  color: #1e40af !important;
+  border-color: #1e40af !important;
   background: transparent !important;
   opacity: 0.5;
 }
@@ -2207,7 +2207,7 @@ a.badge-dark {
 .btn-text-primary {
   background: transparent;
   border-color: transparent;
-  color: #00a9a4 !important;
+  color: #1e40af !important;
   transition: 0.2s all;
 }
 
@@ -2219,13 +2219,13 @@ a.badge-dark {
 .btn-text-primary.active {
   background: rgba(98, 54, 255, 0.15) !important;
   border-color: transparent !important;
-  color: #00a9a4 !important;
+  color: #1e40af !important;
 }
 
 .btn-text-primary.disabled,
 .btn-text-primary:disabled {
-  color: #00a9a4 !important;
-  border-color: #00a9a4 !important;
+  color: #1e40af !important;
+  border-color: #1e40af !important;
   background: transparent !important;
   opacity: 0.5;
 }
@@ -2414,8 +2414,8 @@ a.badge-dark {
 }
 
 .btn-check:checked+.btn-outline-primary {
-  background: #00a9a4 !important;
-  border-color: #00a9a4 !important;
+  background: #1e40af !important;
+  border-color: #1e40af !important;
 }
 
 .btn-check:checked+.btn-outline-secondary {
@@ -2553,7 +2553,7 @@ a.badge-dark {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #00a9a4;
+  color: #1e40af;
 }
 
 .accordion .accordion-header.bg-primary .accordion-button,
@@ -2711,7 +2711,7 @@ a.badge-dark {
 }
 
 .action-button-list>li .btn.text-primary {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
 }
 
 .action-button-list>li .btn.text-secondary {
@@ -2801,7 +2801,7 @@ a.badge-dark {
   font-size: 32px;
   width: 64px;
   height: 64px;
-  background: #00a9a4;
+  background: #1e40af;
   color: #fff;
   display: inline-flex;
   border-radius: 200px;
@@ -2934,7 +2934,7 @@ a.badge-dark {
   line-height: 1em;
   margin-top: 30px;
   margin-bottom: -10px;
-  color: #00a9a4;
+  color: #1e40af;
   text-align: center;
 }
 
@@ -3132,11 +3132,11 @@ a.badge-dark {
 }
 
 .bg-main {
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .bg-primary {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
   color: #FFF;
 }
 
@@ -3176,7 +3176,7 @@ a.badge-dark {
 
 .text-primary,
 a.text-primary {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
 }
 
 .text-secondary,
@@ -3302,9 +3302,9 @@ a.text-dark {
 }
 
 .alert-primary {
-  background: #00a9a4;
+  background: #1e40af;
   color: #fff;
-  border: 1px solid #00a9a4;
+  border: 1px solid #1e40af;
 }
 
 .alert-primary a {
@@ -3322,27 +3322,27 @@ a.text-dark {
 
 .alert-outline-primary {
   background: transparent;
-  color: #00a9a4;
-  border: 2px solid #00a9a4;
+  color: #1e40af;
+  border: 2px solid #1e40af;
 }
 
 .alert-outline-primary a {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
   text-decoration: underline !important;
 }
 
 .alert-outline-primary .alert-title {
-  color: #00a9a4;
+  color: #1e40af;
 }
 
 .alert-outline-primary .btn-close {
-  color: #00a9a4;
+  color: #1e40af;
   opacity: 1;
 }
 
 .alert-outline-primary .btn-close:before,
 .alert-outline-primary .btn-close:after {
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .alert-secondary {
@@ -3742,7 +3742,7 @@ textarea,
 }
 
 .form-group .input-wrapper.active .label {
-  color: #00a9a4 !important;
+  color: #1e40af !important;
 }
 
 .form-group.basic {
@@ -3764,8 +3764,8 @@ textarea,
 
 .form-group.basic .form-control:focus,
 .form-group.basic .custom-select:focus {
-  border-bottom-color: #00a9a4;
-  box-shadow: inset 0 -1px 0 0 #00a9a4;
+  border-bottom-color: #1e40af;
+  box-shadow: inset 0 -1px 0 0 #1e40af;
 }
 
 .form-group.basic .custom-select {
@@ -3959,7 +3959,7 @@ textarea,
 }
 
 .form-group.boxed .form-control:focus {
-  border-color: #00a9a4;
+  border-color: #1e40af;
 }
 
 .form-group.boxed textarea.form-control {
@@ -4088,9 +4088,9 @@ textarea,
 }
 
 .nav-tabs.lined .nav-item .nav-link.active {
-  color: #00a9a4;
+  color: #1e40af;
   background: transparent;
-  border-bottom-color: #00a9a4 !important;
+  border-bottom-color: #1e40af !important;
 }
 
 .form-check {
@@ -4146,8 +4146,8 @@ textarea,
 }
 
 .form-check-input:checked~.form-check-label:after {
-  background-color: #00a9a4;
-  border-color: #00a9a4 !important;
+  background-color: #1e40af;
+  border-color: #1e40af !important;
 }
 
 .form-check-input:checked~.form-check-label:before {
@@ -4288,7 +4288,7 @@ textarea,
 }
 
 .message-item.user .bubble {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
   color: #FFF;
   border-radius: 16px 16px 0 16px;
 }
@@ -4326,7 +4326,7 @@ textarea,
 }
 
 .progress-bar {
-  background: #00a9a4;
+  background: #1e40af;
   height: 14px;
   line-height: 1em;
   display: flex;
@@ -4408,7 +4408,7 @@ textarea,
 }
 
 .chip-primary {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
   color: #fff;
 }
 
@@ -4417,8 +4417,8 @@ textarea,
 }
 
 .chip-primary.chip-outline {
-  color: #00a9a4 !important;
-  box-shadow: inset 0 0 0 1px #00a9a4 !important;
+  color: #1e40af !important;
+  box-shadow: inset 0 0 0 1px #1e40af !important;
 }
 
 .chip-danger {
@@ -4971,7 +4971,7 @@ textarea,
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #00a9a4 !important;
+  color: #1e40af !important;
   font-size: 13px;
   border-right: 1px solid #DCDCE9;
   padding: 16px 6px;
@@ -4990,7 +4990,7 @@ textarea,
 
 .notification-dialog.android-style .notification-footer .notification-button:hover,
 .notification-dialog.android-style .notification-footer .notification-button:active {
-  color: #00a9a4;
+  color: #1e40af;
   background: rgba(220, 220, 233, 0.3);
 }
 
@@ -5116,7 +5116,7 @@ textarea,
 
 .notification-dialog.ios-style .notification-footer .notification-button:hover,
 .notification-dialog.ios-style .notification-footer .notification-button:active {
-  color: #00a9a4;
+  color: #1e40af;
   background: rgba(255, 255, 255, 0.02);
 }
 
@@ -5302,7 +5302,7 @@ textarea,
   content: "";
   display: block;
   height: 140px;
-  background: #00a9a4;
+  background: #1e40af;
 }
 
 .wallet-card {
@@ -5335,7 +5335,7 @@ textarea,
   align-items: center;
   justify-content: center;
   line-height: 1em;
-  color: #00a9a4;
+  color: #1e40af;
   background: rgba(98, 54, 255, 0.1);
   width: 50px;
   height: 64px;
@@ -5344,7 +5344,7 @@ textarea,
 }
 
 .wallet-card .balance .right .button:hover {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
   color: #fff !important;
 }
 
@@ -5384,7 +5384,7 @@ textarea,
 }
 
 .wallet-card .wallet-footer .item .icon-wrapper {
-  background: #00a9a4;
+  background: #1e40af;
   width: 48px;
   height: 48px;
   display: inline-flex;
@@ -5502,7 +5502,7 @@ textarea,
 .bill-box .img-wrapper .iconbox {
   width: 48px;
   height: 48px;
-  background: #00a9a4;
+  background: #1e40af;
   border-radius: 10px;
   line-height: 1em;
   color: #fff;
@@ -5622,7 +5622,7 @@ textarea,
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #00a9a4;
+  background: #1e40af;
   font-size: 26px;
   color: #fff;
 }
@@ -5634,7 +5634,7 @@ textarea,
 .splash-page .iconbox {
   width: 72px;
   height: 72px;
-  background: #00a9a4;
+  background: #1e40af;
   border-radius: 100%;
   display: flex;
   align-items: center;
@@ -5687,7 +5687,7 @@ textarea,
 }
 
 .avatar-section .button {
-  background: #00a9a4;
+  background: #1e40af;
   color: #fff;
   width: 32px;
   height: 32px;
@@ -5703,7 +5703,7 @@ textarea,
 
 .card-block {
   height: 220px;
-  background: #00a9a4;
+  background: #1e40af;
   border-radius: 10px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.09);
   color: #fff;
@@ -5842,8 +5842,8 @@ textarea,
 .gradientSection {
   position: relative;
   text-align: center;
-  background: #00a9a4;
-  background-image: linear-gradient(-208deg, #00a9a4 38%, #8a69ff 100%);
+  background: #1e40af;
+  background-image: linear-gradient(-208deg, #1e40af 38%, #2563eb 100%);
 }
 
 .gradientSection .in {
@@ -5968,7 +5968,7 @@ textarea,
   width: 64px;
   height: 64px;
   border-radius: 100px;
-  background: #00a9a4;
+  background: #1e40af;
   font-size: 32px;
   color: #fff;
 }
@@ -7136,7 +7136,7 @@ body.dark-mode .accordion .accordion-header .accordion-button.collapsed:before {
 }
 
 body.dark-mode .accordion .accordion-header.bg-primary .accordion-button {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
 }
 
 body.dark-mode .accordion .accordion-header.bg-secondary .accordion-button {
@@ -7281,7 +7281,7 @@ body.dark-mode .form-switch .form-check-label:before {
 }
 
 body.dark-mode .form-switch .form-check-input:checked~.form-check-label:after {
-  background: #00a9a4 !important;
+  background: #1e40af !important;
 }
 
 body.dark-mode .chip {
@@ -7412,7 +7412,7 @@ body.dark-mode .verification-input {
 }
 
 body.dark-mode .verification-input:focus {
-  border-color: #00a9a4 !important;
+  border-color: #1e40af !important;
 }
 
 body.dark-mode .input-group .input-group-text {
@@ -7447,7 +7447,7 @@ body.dark-mode .form-group.boxed .form-control {
 }
 
 body.dark-mode .form-group.boxed .form-control:focus {
-  border-color: #00a9a4;
+  border-color: #1e40af;
 }
 
 body.dark-mode .message-divider {
@@ -7641,7 +7641,7 @@ body.dark-mode .nav-tabs.lined .nav-item .nav-link {
 }
 
 body.dark-mode .nav-tabs.lined .nav-item .nav-link.active {
-  color: #00a9a4;
+  color: #1e40af;
 }
 
 body.dark-mode .timeline:before {

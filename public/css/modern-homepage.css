@@ -1,21 +1,21 @@
-/* ═══════════════════════════════════════════════════════════
-   unova saver — MODERN HOMEPAGE v6
-   Correctly color-matched to user dashboard:
-     --primary: #e51c24  (vivid red  — action color)
-     --secondary: #AC39D4 (purple-pink — accent/secondary)
+﻿/* ═══════════════════════════════════════════════════════════
+   Ironstar Standard Bnk — MODERN HOMEPAGE v6
+   Color palette: Deep Royal Blue — mature, premium banking
+     --primary: #1e40af  (deep royal blue — action color)
+     --secondary: #2563eb (medium blue — accent)
    ═══════════════════════════════════════════════════════════ */
 
 /* ── DESIGN TOKENS ───────────────────────────────────────── */
 :root {
-  /* PRIMARY = Topsavers Teal #00a9a4 */
-  --blue: #00a9a4;       /* Primary action — vivid teal */
-  --blue-d: #007875;     /* Darker teal */
-  --blue-l: #20c9c3;     /* Brighter teal */
-  /* SECONDARY = Slate Navy #0f172a */
-  --red: #0284c7;        /* Secondary accent — sky blue */
-  --red-l: #38bdf8;      /* Lighter sky blue */
-  --red-bg: rgba(0,169,164,.10);
-  --red-bg2: rgba(0,169,164,.06);
+  /* PRIMARY = Deep Royal Blue #1e40af */
+  --blue: #1e40af;       /* Primary action — deep royal blue */
+  --blue-d: #1e3a8a;     /* Darker royal blue */
+  --blue-l: #3b82f6;     /* Brighter blue */
+  /* SECONDARY = Rich Indigo accent */
+  --red: #2563eb;        /* Secondary accent — medium blue */
+  --red-l: #60a5fa;      /* Lighter blue */
+  --red-bg: rgba(30,64,175,.10);
+  --red-bg2: rgba(30,64,175,.06);
   /* LIGHT & NAVY BACKGROUNDS */
   --navy: #0f172a;       /* Deep slate navy for hero/footer */
   --txt: #0f172a;
@@ -23,16 +23,16 @@
   --txt-l: #94a3b8;
   --bg: #ffffff;
   --bg2: #f8fafc;
-  --bg3: #edf9f9;        /* Light teal-tinted bg */
+  --bg3: #eff6ff;        /* Light blue-tinted bg */
   --border: #e2e8f0;
-  --border2: rgba(0,169,164,.20);
+  --border2: rgba(30,64,175,.20);
   --green: #10b981;
   --gold: #f59e0b;
   --r: 12px;
   --r-lg: 20px;
-  --shadow-sm: 0 1px 3px rgba(0,169,164,.06);
-  --shadow: 0 4px 16px rgba(0,169,164,.10);
-  --shadow-lg: 0 12px 40px rgba(0,169,164,.18);
+  --shadow-sm: 0 1px 3px rgba(30,64,175,.06);
+  --shadow: 0 4px 16px rgba(30,64,175,.12);
+  --shadow-lg: 0 12px 40px rgba(30,64,175,.20);
   --ease: cubic-bezier(.4,0,.2,1);
 }
 
@@ -54,89 +54,133 @@ a { text-decoration: none; color: inherit; }
 .sr.in { opacity: 1; transform: translateY(0); }
 
 /* ── PRELOADER ───────────────────────────────────────────── */
-/* ── PRELOADER ───────────────────────────────────────────── */
 .bk-preloader {
   position: fixed; inset: 0; z-index: 99999;
-  background: linear-gradient(135deg, #0f172a 0%, #092336 100%);
+  background: #0b1120;
   display: flex; align-items: center; justify-content: center;
-  transition: opacity .6s ease, visibility .6s ease;
+  transition: opacity .7s ease, visibility .7s ease;
   overflow: hidden;
 }
 .bk-preloader.done { opacity: 0; visibility: hidden; pointer-events: none; }
 
-/* ambient drifting glow orbs */
-.bk-pl-orb { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .45; animation: bk-pl-drift 10s ease-in-out infinite; }
-.bk-pl-orb--a { width: 340px; height: 340px; background: rgba(0,169,164,.45); top: -80px; left: -80px; }
-.bk-pl-orb--b { width: 300px; height: 300px; background: rgba(2,132,199,.45); bottom: -90px; right: -60px; animation-delay: 2s; }
-@keyframes bk-pl-drift {
-  0%,100% { transform: translate(0,0) scale(1); }
-  50%      { transform: translate(30px,-20px) scale(1.15); }
+/* Geometric background shapes */
+.bk-pl-geo {
+  position: absolute; border-radius: 4px;
+  opacity: .06; animation: bk-pl-geo-spin 18s linear infinite;
+}
+.bk-pl-geo--1 {
+  width: 320px; height: 320px; border: 1.5px solid #1e40af;
+  top: 10%; left: 8%; transform: rotate(20deg);
+  animation-duration: 22s;
+}
+.bk-pl-geo--2 {
+  width: 180px; height: 180px; border: 1.5px solid #3b82f6;
+  bottom: 12%; right: 10%; transform: rotate(-15deg);
+  animation-direction: reverse; animation-duration: 16s;
+}
+.bk-pl-geo--3 {
+  width: 90px; height: 90px;
+  background: rgba(30,64,175,.55); border-radius: 16px;
+  top: 18%; right: 14%; transform: rotate(35deg);
+  animation-duration: 12s; opacity: .07;
+}
+.bk-pl-geo--4 {
+  width: 50px; height: 50px;
+  background: rgba(59,130,246,.5); border-radius: 10px;
+  bottom: 22%; left: 15%; transform: rotate(-30deg);
+  animation-direction: reverse; animation-duration: 10s; opacity: .08;
+}
+@keyframes bk-pl-geo-spin {
+  0%   { transform: rotate(var(--r,0deg)) scale(1); }
+  50%  { transform: rotate(calc(var(--r,0deg) + 180deg)) scale(1.06); }
+  100% { transform: rotate(calc(var(--r,0deg) + 360deg)) scale(1); }
 }
 
-/* centre body */
-.bk-pl-body { position: relative; text-align: center; z-index: 1; }
+/* Centre body */
+.bk-pl-body { position: relative; text-align: center; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 0; }
 
-/* spinner + logo */
-.bk-pl-logo-wrap { position: relative; width: 130px; height: 130px; margin: 0 auto 26px; display: flex; align-items: center; justify-content: center; }
-.bk-pl-spin {
-  position: absolute; inset: 0; border-radius: 50%;
-  border: 3px solid rgba(255,255,255,.08);
-  border-top-color: #00a9a4; border-right-color: #38bdf8;
-  animation: bk-pl-rotate 1.1s linear infinite;
-}
-@keyframes bk-pl-rotate { to { transform: rotate(360deg); } }
-.bk-pl-logo-box {
-  position: relative; width: 88px; height: 88px; border-radius: 50%;
-  background: rgba(255,255,255,.95);
+/* Logo wrap + pulse rings */
+.bk-pl-logo-wrap {
+  position: relative; width: 120px; height: 120px;
   display: flex; align-items: center; justify-content: center;
-  padding: 10px;
-  box-shadow: 0 0 0 1px rgba(255,255,255,.20), 0 0 35px rgba(0,169,164,.45);
+  margin-bottom: 24px;
 }
-.bk-pl-logo-box img {
-  width: 58px; height: auto;
-  object-fit: contain;
-  animation: bk-pl-pulse 2.2s ease-in-out infinite;
+.bk-pl-ring {
+  position: absolute; inset: 0; border-radius: 50%;
+  border: 1.5px solid rgba(30,64,175,.35);
+  animation: bk-pl-ring-pulse 2.8s ease-in-out infinite;
 }
-@keyframes bk-pl-pulse {
-  0%,100% { transform: scale(1);    opacity: .95; }
-  50%      { transform: scale(1.08); opacity: 1;   }
+.bk-pl-ring--2 {
+  inset: -16px;
+  border-color: rgba(59,130,246,.18);
+  animation-delay: .9s;
+}
+@keyframes bk-pl-ring-pulse {
+  0%,100% { transform: scale(1);    opacity: .6; }
+  50%      { transform: scale(1.1); opacity: .15; }
+}
+.bk-pl-logo-box {
+  width: 86px; height: 86px; border-radius: 22px;
+  background: #fff;
+  display: flex; align-items: center; justify-content: center;
+  padding: 12px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 8px 40px rgba(30,64,175,.45);
+  animation: bk-pl-logo-appear .6s ease both;
+}
+@keyframes bk-pl-logo-appear {
+  from { opacity: 0; transform: scale(.8); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.bk-pl-logo-box img { width: 54px; height: auto; object-fit: contain; }
+
+/* Bank name */
+.bk-pl-brand {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  margin-bottom: 28px;
+  animation: bk-pl-fade-up .7s .2s ease both;
+}
+.bk-pl-brand-name {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px; font-weight: 800; letter-spacing: -.3px;
+  color: #fff;
+}
+.bk-pl-brand-tag {
+  font-size: 10px; font-weight: 700; letter-spacing: 4px;
+  color: rgba(255,255,255,.35); text-transform: uppercase;
+}
+@keyframes bk-pl-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-/* progress bar */
-.bk-pl-progress { width: 220px; height: 5px; margin: 0 auto 16px; border-radius: 4px; background: rgba(255,255,255,.10); overflow: hidden; }
-.bk-pl-progress-fill {
-  height: 100%; width: 0%; border-radius: 4px;
-  background: linear-gradient(90deg, #00a9a4, #38bdf8);
-  transition: width .15s linear;
+/* Progress bar */
+.bk-pl-bar {
+  width: 200px; height: 2px; border-radius: 2px;
+  background: rgba(255,255,255,.08); overflow: hidden;
+  margin-bottom: 14px;
+  animation: bk-pl-fade-up .7s .35s ease both;
+}
+.bk-pl-bar-fill {
+  height: 100%; width: 0%; border-radius: 2px;
+  background: linear-gradient(90deg, #1e40af, #3b82f6, #60a5fa);
+  transition: width .2s ease;
   position: relative; overflow: hidden;
 }
-.bk-pl-progress-fill::after {
+.bk-pl-bar-fill::after {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
-  animation: bk-pl-shimmer 1.4s ease-in-out infinite;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent);
+  animation: bk-pl-shimmer 1.6s ease-in-out infinite;
 }
 @keyframes bk-pl-shimmer {
   0%   { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
+  100% { transform: translateX(200%); }
 }
 
-/* percentage + message */
-.bk-pl-foot { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.bk-pl-pct {
-  font-family: 'Manrope', sans-serif;
-  font-size: 26px; font-weight: 800; color: #fff; letter-spacing: -1px;
-}
-.bk-pl-msg { font-size: 13px; color: rgba(255,255,255,.65); display: flex; align-items: center; gap: 5px; }
-.bk-pl-dots { display: inline-flex; gap: 4px; margin-left: 2px; }
-.bk-pl-dots i {
-  width: 5px; height: 5px; border-radius: 50%; background: #00a9a4;
-  display: inline-block; animation: bk-pl-bounce .9s ease-in-out infinite;
-}
-.bk-pl-dots i.d2 { animation-delay: .18s; }
-.bk-pl-dots i.d3 { animation-delay: .36s; }
-@keyframes bk-pl-bounce {
-  0%,100% { transform: translateY(0);   opacity: .3; }
-  50%      { transform: translateY(-6px); opacity: 1;  }
+/* Status text */
+.bk-pl-status {
+  font-size: 11.5px; font-weight: 500; letter-spacing: .5px;
+  color: rgba(255,255,255,.35); margin: 0;
+  animation: bk-pl-fade-up .7s .45s ease both;
 }
 
 
@@ -253,7 +297,7 @@ a { text-decoration: none; color: inherit; }
 }
 .bk-hero-bg::after {
   content: ''; position: absolute; inset: 0;
-  background: linear-gradient(135deg, rgba(15,23,42,.92) 0%, rgba(0,169,164,.45) 55%, rgba(2,132,199,.50) 100%);
+  background: linear-gradient(135deg, rgba(15,23,42,.92) 0%, rgba(30,64,175,.45) 55%, rgba(2,132,199,.50) 100%);
 }
 .bk-hero-body {
   position: relative; z-index: 2;
@@ -263,8 +307,8 @@ a { text-decoration: none; color: inherit; }
   display: inline-flex; align-items: center; gap: 6px;
   font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
   color: #fff; margin-bottom: 16px;
-  background: rgba(0,169,164,.35); padding: 6px 18px; border-radius: 50px;
-  border: 1px solid rgba(0,169,164,.55);
+  background: rgba(30,64,175,.35); padding: 6px 18px; border-radius: 50px;
+  border: 1px solid rgba(30,64,175,.55);
 }
 .bk-hero-body h1 {
   font-family: 'Manrope', 'Inter', sans-serif;

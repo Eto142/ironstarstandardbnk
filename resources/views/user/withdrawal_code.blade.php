@@ -1,11 +1,11 @@
-@include('user.header')
+﻿@include('user.header')
 
 <style>
     /* ---------- Modern Design Variables ---------- */
     :root {
-        --primary: #00a9a4;
-        --primary-dark: #007875;
-        --primary-gradient: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #023635 80%, #00a9a4 100%);
+        --primary: #1e40af;
+        --primary-dark: #1e3a8a;
+        --primary-gradient: linear-gradient(135deg, #090d16 0%, #0f172a 40%, #1e3a8a 80%, #1e40af 100%);
         --success: #10b981;
         --error: #ef4444;
         --warning: #f59e0b;

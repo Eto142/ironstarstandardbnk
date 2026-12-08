@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -18,10 +18,10 @@
 
 <style>
 :root {
-  --primary: #00a9a4;
-  --primary-dark: #007875;
-  --primary-light: #20c9c3;
-  --accent: #0284c7;
+  --primary: #1e40af;
+  --primary-dark: #1e3a8a;
+  --primary-light: #3b82f6;
+  --accent: #2563eb;
   --navy: #0f172a;
   --navy-dark: #082f49;
   --txt: #0f172a;
@@ -65,7 +65,7 @@ body {
   gap: 6px;
   padding: 8px 18px;
   border-radius: 10px;
-  border: 1.5px solid rgba(0,169,164,.35);
+  border: 1.5px solid rgba(30, 64, 175,.35);
   transition: all .25s ease;
 }
 .auth-header-action:hover {
@@ -113,7 +113,7 @@ body {
   top: -100px; left: -100px;
   width: 320px; height: 320px;
   border-radius: 50%;
-  background: rgba(0,169,164,.30);
+  background: rgba(30, 64, 175,.30);
   filter: blur(60px);
   pointer-events: none;
 }
@@ -123,7 +123,7 @@ body {
   bottom: -80px; right: -80px;
   width: 280px; height: 280px;
   border-radius: 50%;
-  background: rgba(2,132,199,.30);
+  background: rgba(37, 99, 235,.30);
   filter: blur(60px);
   pointer-events: none;
 }
@@ -137,9 +137,9 @@ body {
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  background: rgba(0,169,164,.20);
+  background: rgba(30, 64, 175,.20);
   color: var(--primary-light);
-  border: 1px solid rgba(0,169,164,.35);
+  border: 1px solid rgba(30, 64, 175,.35);
   padding: 6px 14px;
   border-radius: 50px;
   margin-bottom: 20px;
@@ -160,7 +160,7 @@ body {
 
 /* Virtual Card Display */
 .v-card {
-  background: linear-gradient(135deg, #00a9a4 0%, #0284c7 60%, #0f172a 100%);
+  background: linear-gradient(135deg, #1e40af 0%, #2563eb 60%, #0f172a 100%);
   border-radius: 16px;
   padding: 24px;
   color: #fff;
@@ -234,7 +234,7 @@ body {
   outline: none;
   background: #fff;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(0,169,164,.14);
+  box-shadow: 0 0 0 3px rgba(30, 64, 175,.14);
 }
 .form-control:focus + .input-icon,
 .input-wrap:focus-within i.input-icon { color: var(--primary); }
@@ -264,7 +264,7 @@ body {
   border: none;
   border-radius: 10px;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(0,169,164,.30);
+  box-shadow: 0 4px 14px rgba(30, 64, 175,.30);
   transition: all .25s ease;
   display: flex;
   align-items: center;
@@ -273,7 +273,7 @@ body {
 }
 .btn-submit:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(0,169,164,.40);
+  box-shadow: 0 8px 22px rgba(30, 64, 175,.40);
 }
 .btn-submit:disabled { opacity: .7; cursor: not-allowed; transform: none; }
 
@@ -347,7 +347,7 @@ footer { text-align: center; padding: 16px; font-size: 12px; color: var(--txt-mu
           <div class="v-card">
             <div class="v-card-top">
               <div class="v-card-chip"></div>
-              <span class="v-card-logo">TOPSAVERS</span>
+              <span class="v-card-logo">IRONSTAR STANDARD BANK</span>
             </div>
             <div class="v-card-num">•••• •••• •••• 4092</div>
             <div class="v-card-bottom">

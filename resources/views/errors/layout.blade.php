@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -21,10 +21,10 @@
    Ironstar standard bnk — ERROR PAGE DESIGN SYSTEM
    ======================================================== */
 :root {
-  --primary: #00a9a4;
-  --primary-dark: #007875;
-  --primary-light: #20c9c3;
-  --accent: #0284c7;
+  --primary: #1e40af;
+  --primary-dark: #1e3a8a;
+  --primary-light: #3b82f6;
+  --accent: #2563eb;
   --navy: #0f172a;
   --navy-mid: #1e293b;
   --navy-dark: #082f49;
@@ -161,7 +161,7 @@ body {
 
 .err-logo:hover img {
   transform: scale(1.06);
-  filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(0, 169, 164, 0.5));
+  filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(30, 64, 175, 0.5));
 }
 
 /* ========================
@@ -194,8 +194,8 @@ body {
   width: 88px;
   height: 88px;
   border-radius: 50%;
-  background: linear-gradient(135deg, rgba(0, 169, 164, 0.15), rgba(2, 132, 199, 0.1));
-  border: 2px solid rgba(0, 169, 164, 0.25);
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.15), rgba(37, 99, 235, 0.1));
+  border: 2px solid rgba(30, 64, 175, 0.25);
   margin-bottom: 24px;
   animation: errPulseIcon 3s ease-in-out infinite;
 }
@@ -209,8 +209,8 @@ body {
 }
 
 @keyframes errPulseIcon {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 169, 164, 0.2); transform: scale(1); }
-  50% { box-shadow: 0 0 0 12px rgba(0, 169, 164, 0); transform: scale(1.04); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(30, 64, 175, 0.2); transform: scale(1); }
+  50% { box-shadow: 0 0 0 12px rgba(30, 64, 175, 0); transform: scale(1.04); }
 }
 
 /* ========================
@@ -294,12 +294,12 @@ body {
 .err-btn--fill {
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(0, 169, 164, 0.3);
+  box-shadow: 0 4px 14px rgba(30, 64, 175, 0.3);
 }
 
 .err-btn--fill:hover {
   background: linear-gradient(135deg, var(--primary-light), var(--primary));
-  box-shadow: 0 6px 20px rgba(0, 169, 164, 0.45);
+  box-shadow: 0 6px 20px rgba(30, 64, 175, 0.45);
   transform: translateY(-2px);
 }
 
@@ -309,7 +309,7 @@ body {
 
 .err-btn--fill:active {
   transform: translateY(0);
-  box-shadow: 0 2px 8px rgba(0, 169, 164, 0.3);
+  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.3);
 }
 
 /* Ghost / outline button */
@@ -403,8 +403,8 @@ body {
   gap: 6px;
   padding: 6px 14px;
   border-radius: 20px;
-  background: rgba(0, 169, 164, 0.08);
-  border: 1px solid rgba(0, 169, 164, 0.15);
+  background: rgba(30, 64, 175, 0.08);
+  border: 1px solid rgba(30, 64, 175, 0.15);
   font-size: 11.5px;
   font-weight: 500;
   color: var(--primary-light);
@@ -562,3 +562,4 @@ body {
 
 </body>
 </html>
+

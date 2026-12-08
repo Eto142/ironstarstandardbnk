@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Top Saver Trust Bank - Premium Dashboard</title>
+    <title>Iron Star Standard Bank - Premium Dashboard</title>
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,15 +12,15 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
         :root {
-            --primary: #00a9a4;
-            --primary-light: #20c9c3;
-            --primary-dark: #007875;
+            --primary: #1e40af;
+            --primary-light: #3b82f6;
+            --primary-dark: #1e3a8a;
             --secondary: #0f172a;
-            --accent: #0284c7;
+            --accent: #2563eb;
             --success: #10b981;
             --danger: #ef4444;
             --warning: #f59e0b;
-            --info: #0284c7;
+            --info: #2563eb;
             --light: #f8fafc;
             --dark: #090d16;
             --gray: #64748b;
@@ -58,7 +58,7 @@
             box-shadow: 10px 0 30px rgba(15, 23, 42, 0.04);
             transition: var(--transition);
             z-index: 1050;
-            border-right: 1px solid rgba(0, 169, 164, 0.12);
+            border-right: 1px solid rgba(30, 64, 175, 0.12);
             display: flex;
             flex-direction: column;
         }
@@ -70,7 +70,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 1px solid rgba(0, 169, 164, 0.12);
+            border-bottom: 1px solid rgba(30, 64, 175, 0.12);
         }
 
         .sidebar-header img {
@@ -126,28 +126,28 @@
         }
 
         .nav-link:hover {
-            color: #007875;
-            background-color: rgba(0, 169, 164, 0.06);
+            color: #1e3a8a;
+            background-color: rgba(30, 64, 175, 0.06);
             transform: translateX(3px);
         }
 
         .nav-link:hover i {
-            background: rgba(0, 169, 164, 0.15);
-            color: #00a9a4;
+            background: rgba(30, 64, 175, 0.15);
+            color: #1e40af;
         }
 
         .nav-link.active {
-            color: #007875;
+            color: #1e3a8a;
             font-weight: 700;
-            background: linear-gradient(135deg, rgba(0, 169, 164, 0.12) 0%, rgba(2, 132, 199, 0.08) 100%);
-            border: 1px solid rgba(0, 169, 164, 0.2);
-            box-shadow: 0 4px 12px rgba(0, 169, 164, 0.08);
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.12) 0%, rgba(37, 99, 235, 0.08) 100%);
+            border: 1px solid rgba(30, 64, 175, 0.2);
+            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.08);
         }
 
         .nav-link.active i {
-            background: linear-gradient(135deg, #007875 0%, #00a9a4 100%);
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
             color: #ffffff;
-            box-shadow: 0 3px 8px rgba(0, 169, 164, 0.3);
+            box-shadow: 0 3px 8px rgba(30, 64, 175, 0.3);
         }
 
         .nav-link.active::before {
@@ -157,9 +157,9 @@
             top: 15%;
             height: 70%;
             width: 4px;
-            background: #00a9a4;
+            background: #1e40af;
             border-radius: 0 4px 4px 0;
-            box-shadow: 0 0 10px rgba(0, 169, 164, 0.6);
+            box-shadow: 0 0 10px rgba(30, 64, 175, 0.6);
         }
 
         .logout-link {
@@ -233,7 +233,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid rgba(0, 169, 164, 0.15);
+            border-bottom: 1px solid rgba(30, 64, 175, 0.15);
             color: #0f172a;
         }
 
@@ -241,7 +241,7 @@
             border: 1px solid #e2e8f0;
             background: #f8fafc;
             font-size: 1.1rem;
-            color: #007875;
+            color: #1e3a8a;
             cursor: pointer;
             width: 42px;
             height: 42px;
@@ -253,9 +253,9 @@
         }
 
         .toggle-btn:hover {
-            background-color: rgba(0, 169, 164, 0.1);
-            color: #00a9a4;
-            border-color: rgba(0, 169, 164, 0.3);
+            background-color: rgba(30, 64, 175, 0.1);
+            color: #1e40af;
+            border-color: rgba(30, 64, 175, 0.3);
             transform: translateY(-1px);
         }
 
@@ -274,13 +274,13 @@
             height: 42px;
             border-radius: 50%;
             object-fit: cover;
-            border: 2px solid #00a9a4;
+            border: 2px solid #1e40af;
             transition: var(--transition);
         }
 
         .profile-img:hover {
             transform: scale(1.05);
-            box-shadow: 0 0 15px rgba(0, 169, 164, 0.3);
+            box-shadow: 0 0 15px rgba(30, 64, 175, 0.3);
         }
 
         .notification-badge {
@@ -342,13 +342,13 @@
         }
 
         .link-item:hover {
-            color: #007875;
-            background: rgba(0, 169, 164, 0.08);
+            color: #1e3a8a;
+            background: rgba(30, 64, 175, 0.08);
         }
 
         .link-item.active {
-            color: #007875;
-            background: rgba(0, 169, 164, 0.12);
+            color: #1e3a8a;
+            background: rgba(30, 64, 175, 0.12);
             font-weight: 700;
         }
 
@@ -358,9 +358,9 @@
             top: -8px;
             width: 22px;
             height: 3px;
-            background: #00a9a4;
+            background: #1e40af;
             border-radius: 0 0 4px 4px;
-            box-shadow: 0 2px 8px rgba(0, 169, 164, 0.4);
+            box-shadow: 0 2px 8px rgba(30, 64, 175, 0.4);
         }
 
         .link-item i {
@@ -756,18 +756,8 @@
         .delay-4 { animation-delay: 0.4s; }
     </style>
 </head>
-<!-- Smartsupp Live Chat script -->
-<script type="text/javascript">
-var _smartsupp = _smartsupp || {};
-_smartsupp.key = '400579ce64e0abc3d4c0be6882ce7b545d338a5c';
-window.smartsupp||(function(d) {
-  var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
-  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
-  c.type='text/javascript';c.charset='utf-8';c.async=true;
-  c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
-})(document);
-</script>
-<noscript> Powered by <a href=“https://www.smartsupp.com” target=“_blank”>Smartsupp</a></noscript>
+
+
 <body>
     <!-- Premium Sidebar -->
     <aside id="sidebar">
@@ -890,7 +880,7 @@ window.smartsupp||(function(d) {
                 <i class="fas fa-bars"></i>
             </button>
             <div class="d-none d-sm-flex align-items-center gap-2">
-                <span class="badge rounded-pill px-3 py-1.5 font-monospace small d-inline-flex align-items-center gap-1.5" style="background: rgba(0, 169, 164, 0.08); border: 1px solid rgba(0, 169, 164, 0.2); color: #007875 !important; font-weight: 600;">
+                <span class="badge rounded-pill px-3 py-1.5 font-monospace small d-inline-flex align-items-center gap-1.5" style="background: rgba(30, 64, 175, 0.08); border: 1px solid rgba(30, 64, 175, 0.2); color: #1e3a8a !important; font-weight: 600;">
                     <i class="fas fa-shield-alt text-success"></i> 256-bit SSL Encrypted
                 </span>
             </div>
@@ -900,7 +890,7 @@ window.smartsupp||(function(d) {
             <div class="user-profile">
                 <div class="text-end d-none d-md-block">
                     <div class="fw-bold mb-0" style="color: #0f172a; font-size: 0.92rem;">{{ Auth::user()->first_name }} {{ Auth::user()->last_name }}</div>
-                    <small class="font-monospace fw-semibold" style="color: #007875; font-size: 0.76rem;">Acc: {{ Auth::user()->account_number ?? Auth::user()->a_number }}</small>
+                    <small class="font-monospace fw-semibold" style="color: #1e3a8a; font-size: 0.76rem;">Acc: {{ Auth::user()->account_number ?? Auth::user()->a_number }}</small>
                 </div>
                 <div class="profile-img-container position-relative">
                     <a class="d-inline-block p-0.5 rounded-circle" href="javascript:void(0)" role="button" onclick="triggerFileInput()" title="Click to update avatar">

@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Control Center | Top Saver Trust Bank</title>
+    <title>Admin Control Center | Iron Star Standard Bank</title>
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,13 +17,13 @@
         :root {
             --primary-color: #090d16;
             --secondary-color: #0f172a;
-            --accent-color: #00a9a4;
+            --accent-color: #1e40af;
             --light-color: #f8fafc;
             --dark-color: #041f23;
             --success-color: #10b981;
             --danger-color: #ef4444;
             --warning-color: #f59e0b;
-            --info-color: #0284c7;
+            --info-color: #2563eb;
         }
         
         body {
@@ -408,3 +408,4 @@
      
         </div>
     </div>
+

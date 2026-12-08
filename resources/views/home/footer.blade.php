@@ -77,22 +77,38 @@
   (function(){
     var preloader = document.getElementById('bkPreloader');
     var fill = document.getElementById('bkPlFill');
-    var pctEl = document.getElementById('bkPlPct');
+    var statusEl = document.getElementById('bkPlPct');
+    var messages = [
+      'Establishing secure connection\u2026',
+      'Verifying encryption protocols\u2026',
+      'Loading your banking portal\u2026',
+      'Almost ready\u2026'
+    ];
+    var msgIndex = 0;
     var count = 0;
+
     var timer = setInterval(function(){
-      count++;
-      if(pctEl) pctEl.textContent = count + '%';
+      count += 1.4;
+      if(count > 100) count = 100;
       if(fill) fill.style.width = count + '%';
+
+      var newMsgIdx = Math.floor((count / 100) * messages.length);
+      if(newMsgIdx !== msgIndex && newMsgIdx < messages.length){
+        msgIndex = newMsgIdx;
+        if(statusEl) statusEl.textContent = messages[msgIndex];
+      }
+
       if(count >= 100){
         clearInterval(timer);
-        setTimeout(function(){ if(preloader) preloader.classList.add('done'); }, 300);
+        setTimeout(function(){ if(preloader) preloader.classList.add('done'); }, 400);
       }
-    }, 12);
+    }, 18);
+
     window.addEventListener('load', function(){
       clearInterval(timer);
-      if(pctEl) pctEl.textContent = '100%';
       if(fill) fill.style.width = '100%';
-      setTimeout(function(){ if(preloader) preloader.classList.add('done'); }, 350);
+      if(statusEl) statusEl.textContent = 'Welcome.';
+      setTimeout(function(){ if(preloader) preloader.classList.add('done'); }, 450);
     });
   })();
 

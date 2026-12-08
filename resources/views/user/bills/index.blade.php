@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <style>
     .bill-tile {
@@ -16,7 +16,7 @@
     }
 
     .bill-tile i {
-        color: #007875;
+        color: #1e3a8a;
         font-size: 1.8rem;
     }
 </style>
@@ -90,3 +90,4 @@
 </script>
 
 @include('user.footer')
+

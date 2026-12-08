@@ -1,4 +1,4 @@
-@include('user.header')
+﻿@include('user.header')
 
 <!-- Dashboard Main Content -->
 <div class="container-fluid px-2 px-md-4 py-3">
@@ -8,12 +8,12 @@
 
     <!-- Account Overview Card (Ultra-Premium Luxury Edition) -->
     <div class="col-lg-8">
-      <div class="card border-0 shadow-lg rounded-4 text-white overflow-hidden h-100" style="background: linear-gradient(135deg, #004d4a 0%, #007875 45%, #009691 85%, #00a9a4 100%); position: relative; border: 1px solid rgba(255, 255, 255, 0.2) !important; box-shadow: 0 15px 35px rgba(0, 169, 164, 0.2) !important;">
+      <div class="card border-0 shadow-lg rounded-4 text-white overflow-hidden h-100" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e3a8a 45%, #2563eb 85%, #1e40af 100%); position: relative; border: 1px solid rgba(255, 255, 255, 0.2) !important; box-shadow: 0 15px 35px rgba(30, 64, 175, 0.2) !important;">
         
         <!-- Ambient Metallic Glows & Decorative Watermark -->
-        <div style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; background: rgba(0, 169, 164, 0.25); filter: blur(65px); border-radius: 50%; pointer-events: none;"></div>
-        <div style="position: absolute; left: -80px; bottom: -80px; width: 240px; height: 240px; background: rgba(2, 132, 199, 0.2); filter: blur(55px); border-radius: 50%; pointer-events: none;"></div>
-        <div style="position: absolute; right: 24px; top: 20px; font-family: 'Manrope', sans-serif; font-size: 3.5rem; font-weight: 900; color: rgba(255,255,255,0.03); letter-spacing: 4px; pointer-events: none; user-select: none;">TOPSAVERS</div>
+        <div style="position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; background: rgba(30, 64, 175, 0.25); filter: blur(65px); border-radius: 50%; pointer-events: none;"></div>
+        <div style="position: absolute; left: -80px; bottom: -80px; width: 240px; height: 240px; background: rgba(37, 99, 235, 0.2); filter: blur(55px); border-radius: 50%; pointer-events: none;"></div>
+        <div style="position: absolute; right: 24px; top: 20px; font-family: 'Manrope', sans-serif; font-size: 3.5rem; font-weight: 900; color: rgba(255,255,255,0.03); letter-spacing: 4px; pointer-events: none; user-select: none;">IRONSTAR STANDARD BANK</div>
 
         <div class="card-body p-4 p-md-4.5 d-flex flex-column justify-content-between position-relative z-1">
 
@@ -25,7 +25,7 @@
                 <i class="fas fa-university text-info" style="font-size: 0.85rem;"></i>
                 <span class="fw-bold text-white font-monospace text-uppercase" style="font-size: 0.82rem; letter-spacing: 0.5px;">ACCOUNT HOLDER: {{ Auth::user()->first_name }} {{ Auth::user()->last_name }}</span>
               </div>
-              <span class="badge rounded-pill px-3 py-1.5 text-uppercase font-monospace shadow-sm" style="background: rgba(0, 169, 164, 0.25); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4); font-size: 0.72rem;">
+              <span class="badge rounded-pill px-3 py-1.5 text-uppercase font-monospace shadow-sm" style="background: rgba(30, 64, 175, 0.25); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4); font-size: 0.72rem;">
                 <i class="fas fa-piggy-bank me-1.5"></i> {{ Auth::user()->account_type ?? 'SAVINGS ACCOUNT' }}
               </span>
             </div>
@@ -61,7 +61,7 @@
               </div>
 
               @if(Auth::user()->payment_status == 1)
-                <a href="{{ route('user.payments.index') }}" class="btn btn-sm text-white rounded-pill px-4 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #0284c7, #00a9a4); border: none; font-size: 0.85rem;">
+                <a href="{{ route('user.payments.index') }}" class="btn btn-sm text-white rounded-pill px-4 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2" style="background: linear-gradient(135deg, #2563eb, #1e40af); border: none; font-size: 0.85rem;">
                   <i class="fas fa-bolt"></i> Make Payment
                 </a>
               @endif
@@ -75,7 +75,7 @@
               <!-- Account Number Column -->
               <div class="col-12 col-md-5">
                 <div class="d-flex align-items-center gap-3 p-2.5 rounded-3" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.08);">
-                  <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; background: rgba(0, 169, 164, 0.25); color: #20c9c3; border: 1px solid rgba(0, 169, 164, 0.4);">
+                  <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; background: rgba(30, 64, 175, 0.25); color: #3b82f6; border: 1px solid rgba(30, 64, 175, 0.4);">
                     <i class="fas fa-university"></i>
                   </div>
                   <div class="flex-grow-1 overflow-hidden">
@@ -98,7 +98,7 @@
                   </div>
                   <div>
                     <span class="text-white-50 text-uppercase font-monospace d-block" style="font-size: 0.68rem; letter-spacing: 0.8px;">Currency</span>
-                    <span class="badge text-dark fw-extrabold px-2.5 py-1 font-monospace" style="background: #20c9c3; font-size: 0.82rem;">{{ Auth::user()->currency }}</span>
+                    <span class="badge text-dark fw-extrabold px-2.5 py-1 font-monospace" style="background: #3b82f6; font-size: 0.82rem;">{{ Auth::user()->currency }}</span>
                   </div>
                 </div>
               </div>
@@ -106,7 +106,7 @@
               <!-- Routing / Swift Column -->
               <div class="col-6 col-md-4">
                 <div class="d-flex align-items-center gap-2.5 p-2.5 rounded-3" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.08);">
-                  <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; background: rgba(2, 132, 199, 0.25); color: #38bdf8; border: 1px solid rgba(2, 132, 199, 0.4);">
+                  <div class="rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; background: rgba(37, 99, 235, 0.25); color: #60a5fa; border: 1px solid rgba(37, 99, 235, 0.4);">
                     <i class="fas fa-network-wired"></i>
                   </div>
                   <div class="flex-grow-1 overflow-hidden">
@@ -128,7 +128,7 @@
           <div class="pt-3 border-top border-white border-opacity-10">
             <div class="row g-2.5">
               <div class="col-12 col-sm-4">
-                <a href="{{ route('user.deposit.index') }}" class="btn btn-light w-100 rounded-3 fw-bold py-2.5 px-3 d-flex align-items-center justify-content-center gap-2 shadow-sm transition hover-lift" style="color: #007875; background: #ffffff; border: none; font-size: 0.88rem;">
+                <a href="{{ route('user.deposit.index') }}" class="btn btn-light w-100 rounded-3 fw-bold py-2.5 px-3 d-flex align-items-center justify-content-center gap-2 shadow-sm transition hover-lift" style="color: #1e3a8a; background: #ffffff; border: none; font-size: 0.88rem;">
                   <i class="fas fa-plus-circle text-success fs-6"></i> Deposit Funds
                 </a>
               </div>
@@ -178,9 +178,9 @@
             </div>
           @else
             <!-- Active Card Display -->
-            <div class="rounded-4 p-3 mb-3 text-white position-relative overflow-hidden shadow" style="background: linear-gradient(135deg, #00a9a4 0%, #0284c7 60%, #0f172a 100%);">
+            <div class="rounded-4 p-3 mb-3 text-white position-relative overflow-hidden shadow" style="background: linear-gradient(135deg, #1e40af 0%, #2563eb 60%, #0f172a 100%);">
               <div class="d-flex justify-content-between align-items-center mb-3">
-                <span class="fw-bold font-monospace" style="font-size: 0.85rem; letter-spacing: 1px;">TOPSAVERS TRUST</span>
+                <span class="fw-bold font-monospace" style="font-size: 0.85rem; letter-spacing: 1px;">IRONSTAR STANDARD BANK</span>
                 <i class="fab fa-cc-mastercard fa-2x"></i>
               </div>
 
@@ -258,8 +258,8 @@
         <div class="row row-cols-2 row-cols-sm-3 row-cols-md-6 g-3">
           <!-- Deposit Shortcut -->
           <div class="col">
-            <a href="{{ route('user.deposit.index') }}" class="card border rounded-4 text-center text-decoration-none p-3 h-100 transition shadow-sm hover-lift" style="background: #ffffff; border-color: rgba(0, 169, 164, 0.15) !important;">
-              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #00a9a4, #10b981); box-shadow: 0 6px 15px rgba(0, 169, 164, 0.25) !important;">
+            <a href="{{ route('user.deposit.index') }}" class="card border rounded-4 text-center text-decoration-none p-3 h-100 transition shadow-sm hover-lift" style="background: #ffffff; border-color: rgba(30, 64, 175, 0.15) !important;">
+              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #1e40af, #10b981); box-shadow: 0 6px 15px rgba(30, 64, 175, 0.25) !important;">
                 <i class="fas fa-plus-circle"></i>
               </div>
               <span class="fw-bold text-dark d-block mb-0.5" style="font-size: 0.88rem;">Deposit</span>
@@ -269,8 +269,8 @@
 
           <!-- Transfer Shortcut -->
           <div class="col">
-            <a href="{{ route('user.transfer.bank') }}" class="card border rounded-4 text-center text-decoration-none p-3 h-100 transition shadow-sm hover-lift" style="background: #ffffff; border-color: rgba(2, 132, 199, 0.15) !important;">
-              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #0284c7, #2563eb); box-shadow: 0 6px 15px rgba(2, 132, 199, 0.25) !important;">
+            <a href="{{ route('user.transfer.bank') }}" class="card border rounded-4 text-center text-decoration-none p-3 h-100 transition shadow-sm hover-lift" style="background: #ffffff; border-color: rgba(37, 99, 235, 0.15) !important;">
+              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #2563eb, #2563eb); box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25) !important;">
                 <i class="fas fa-paper-plane"></i>
               </div>
               <span class="fw-bold text-dark d-block mb-0.5" style="font-size: 0.88rem;">Bank Transfer</span>
@@ -347,7 +347,7 @@
           <!-- Mutual Funds Shortcut -->
           <div class="col">
             <a href="{{ route('user.mutual-funds') }}" class="card border rounded-4 text-center text-decoration-none p-3 h-100 transition shadow-sm hover-lift" style="background: #ffffff; border-color: rgba(14, 165, 233, 0.15) !important;">
-              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #0ea5e9, #0284c7); box-shadow: 0 6px 15px rgba(14, 165, 233, 0.25) !important;">
+              <div class="rounded-circle text-white mx-auto mb-2.5 d-flex align-items-center justify-content-center shadow-sm" style="width: 48px; height: 48px; font-size: 1.25rem; background: linear-gradient(135deg, #0ea5e9, #2563eb); box-shadow: 0 6px 15px rgba(14, 165, 233, 0.25) !important;">
                 <i class="fas fa-layer-group"></i>
               </div>
               <span class="fw-bold text-dark d-block mb-0.5" style="font-size: 0.88rem;">Mutual Funds</span>
@@ -393,7 +393,7 @@
             @foreach($transaction as $details)
               <div class="d-flex align-items-center justify-content-between p-3 mb-2 rounded-3 bg-light hover-bg-white border border-transparent hover-border transition">
                 <div class="d-flex align-items-center gap-3">
-                  <div class="rounded-circle p-2 d-flex align-items-center justify-content-center text-white" style="width: 42px; height: 42px; background: linear-gradient(135deg, #00a9a4, #0284c7);">
+                  <div class="rounded-circle p-2 d-flex align-items-center justify-content-center text-white" style="width: 42px; height: 42px; background: linear-gradient(135deg, #1e40af, #2563eb);">
                     @if($details->transaction == 'Bank Transfer')
                       <i class="fas fa-exchange-alt"></i>
                     @elseif($details->transaction == 'Loan')
@@ -496,14 +496,14 @@
         <div id="bankCarousel" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <div class="p-4 p-md-5 text-white" style="background: linear-gradient(135deg, #0f172a 0%, #00a9a4 100%);">
+              <div class="p-4 p-md-5 text-white" style="background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%);">
                 <h4 class="fw-bold mb-2">High-Yield Tenured Savings</h4>
                 <p class="mb-3 text-white-50">Earn up to 8.5% p.a. guaranteed returns on long-term fixed deposit accounts.</p>
-                <a href="{{ route('user.deposit.index') }}" class="btn btn-light btn-sm fw-bold rounded-pill px-4" style="color: #00a9a4;">Explore Deposits</a>
+                <a href="{{ route('user.deposit.index') }}" class="btn btn-light btn-sm fw-bold rounded-pill px-4" style="color: #1e40af;">Explore Deposits</a>
               </div>
             </div>
             <div class="carousel-item">
-              <div class="p-4 p-md-5 text-white" style="background: linear-gradient(135deg, #0284c7 0%, #00a9a4 100%);">
+              <div class="p-4 p-md-5 text-white" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);">
                 <h4 class="fw-bold mb-2">Instant Global Transfers</h4>
                 <p class="mb-3 text-white-50">Send money internationally across 50+ countries with live real-time FX rates.</p>
                 <a href="{{ route('user.transfer.bank') }}" class="btn btn-light btn-sm fw-bold rounded-pill px-4 text-primary">Transfer Funds</a>
