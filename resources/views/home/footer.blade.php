@@ -177,6 +177,36 @@
   } else {
     srEls.forEach(function(el){ el.classList.add('in'); });
   }
+
+  /* --- Stats Counter --- */
+  var statNums = document.querySelectorAll('.bk-stat-num');
+  function formatNum(val, target){
+    if(target >= 1000000) return (val/1000000).toFixed(val >= target ? 1 : 1) + 'M+';
+    if(target >= 1000)    return (val >= target ? target/1000 : Math.floor(val/1000)) + (val >= target ? 'K+' : 'K');
+    return Math.floor(val) + (val >= target ? '+' : '');
+  }
+  function animateStat(el){
+    var target = parseInt(el.getAttribute('data-target'), 10);
+    var duration = 2000, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var val = eased * target;
+      el.textContent = formatNum(val, target);
+      if(progress < 1) requestAnimationFrame(step);
+      else el.textContent = formatNum(target, target);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window && statNums.length){
+    var statObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ animateStat(e.target); statObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    statNums.forEach(function(el){ statObs.observe(el); });
+  }
 })();
 </script>
 </body>
