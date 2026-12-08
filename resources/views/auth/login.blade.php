@@ -4,560 +4,444 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="csrf-token" content="{{ csrf_token() }}">
-<title>Sign In - Ironstar standard bnk</title>
+<title>Sign In  Ironstar Standard Bank</title>
 <link rel="shortcut icon" href="{{ asset('home/asset/img/logo.png') }}" type="image/png">
-
-<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-
-<!-- Remix Icons & Font Awesome -->
-<link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 <style>
-:root {
-  --primary: #1e40af;
-  --primary-dark: #1e3a8a;
-  --primary-light: #3b82f6;
-  --accent: #2563eb;
-  --navy: #0f172a;
-  --navy-dark: #082f49;
-  --txt: #0f172a;
-  --txt-muted: #64748b;
-  --bg-light: #f8fafc;
-  --card-bg: #ffffff;
-  --border: #e2e8f0;
-  --error: #ef4444;
-  --success: #10b981;
-  --radius: 14px;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+:root{
+  --blue:#1e40af;--blue-d:#1e3a8a;--blue-l:#3b82f6;
+  --navy:#0f172a;--txt:#0f172a;--muted:#64748b;
+  --border:#e2e8f0;--red:#ef4444;--green:#10b981;--gold:#f59e0b;
+}
+body{
+  font-family:'Inter',-apple-system,sans-serif;
+  color:var(--txt);
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  min-height:100vh;
 }
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background-color: var(--bg-light);
-  color: var(--txt);
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+/* Full-page background */
+.page-bg{
+  position:fixed;inset:0;z-index:0;
+  background:url('{{ asset('frontassets/images/banner/4.jpg') }}') center/cover no-repeat;
+  animation:slowZoom 20s ease-in-out infinite alternate;
+}
+@keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+.page-overlay{
+  position:fixed;inset:0;z-index:1;
+  background:linear-gradient(135deg,rgba(10,15,35,.88) 0%,rgba(15,30,70,.78) 50%,rgba(10,15,35,.82) 100%);
 }
 
-/* Header */
-.auth-header {
-  background: var(--card-bg);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 28px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+/* Floating particles (pure CSS) */
+.particles{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;}
+.particle{
+  position:absolute;border-radius:50%;
+  background:rgba(59,130,246,.15);
+  animation:floatUp linear infinite;
 }
-.auth-header-logo img { height: 48px; width: auto; }
-.auth-header-action {
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--primary);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 18px;
-  border-radius: 10px;
-  border: 1.5px solid rgba(30, 64, 175,.35);
-  transition: all .25s ease;
-}
-.auth-header-action:hover {
-  background: var(--primary);
-  color: #fff;
-  border-color: var(--primary);
+.particle:nth-child(1){width:6px;height:6px;left:10%;animation-duration:12s;animation-delay:0s;}
+.particle:nth-child(2){width:4px;height:4px;left:25%;animation-duration:15s;animation-delay:2s;}
+.particle:nth-child(3){width:8px;height:8px;left:45%;animation-duration:10s;animation-delay:4s;}
+.particle:nth-child(4){width:5px;height:5px;left:65%;animation-duration:14s;animation-delay:1s;}
+.particle:nth-child(5){width:7px;height:7px;left:80%;animation-duration:11s;animation-delay:3s;}
+.particle:nth-child(6){width:3px;height:3px;left:90%;animation-duration:16s;animation-delay:5s;}
+@keyframes floatUp{
+  0%{bottom:-20px;opacity:0}
+  10%{opacity:.6}
+  90%{opacity:.4}
+  100%{bottom:110%;opacity:0}
 }
 
-/* Main Layout Grid */
-.auth-wrapper {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 32px 16px;
+/* Main wrapper */
+.login-wrap{
+  position:relative;z-index:10;
+  width:100%;max-width:1060px;
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:0;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 32px 80px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.2);
+  margin:20px;
 }
 
-.auth-card {
-  width: 100%;
-  max-width: 1040px;
-  background: var(--card-bg);
-  border-radius: 20px;
-  box-shadow: 0 20px 60px rgba(15,23,42,.08), 0 1px 3px rgba(0,0,0,.05);
-  border: 1px solid var(--border);
-  display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  overflow: hidden;
+/* Left brand half */
+.lw-brand{
+  background:linear-gradient(160deg,rgba(15,23,42,.85) 0%,rgba(30,64,175,.65) 100%);
+  backdrop-filter:blur(2px);
+  padding:52px 44px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  border-right:1px solid rgba(255,255,255,.08);
 }
+.lw-logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-bottom:40px;}
+.lw-logo img{height:42px;filter:brightness(0) invert(1);}
 
-/* Left Brand Panel */
-.brand-panel {
-  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
-  color: #fff;
-  padding: 48px 36px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  position: relative;
-  overflow: hidden;
+.lw-tagline{margin-bottom:auto;}
+.lw-pill{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(147,197,253,1);
+  background:rgba(30,64,175,.25);
+  border:1px solid rgba(59,130,246,.3);
+  padding:5px 14px;border-radius:50px;margin-bottom:18px;
 }
+.lw-h1{
+  font-family:'Manrope',sans-serif;
+  font-size:52px;font-weight:900;line-height:1.05;
+  color:#fff;letter-spacing:-2px;margin-bottom:16px;
+}
+.lw-h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#93c5fd 0%,#c4b5fd 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lw-desc{font-size:14.5px;color:rgba(255,255,255,.58);line-height:1.75;max-width:360px;margin-bottom:40px;}
 
-.brand-panel::before {
-  content: '';
-  position: absolute;
-  top: -100px; left: -100px;
-  width: 320px; height: 320px;
-  border-radius: 50%;
-  background: rgba(30, 64, 175,.30);
-  filter: blur(60px);
-  pointer-events: none;
-}
-.brand-panel::after {
-  content: '';
-  position: absolute;
-  bottom: -80px; right: -80px;
-  width: 280px; height: 280px;
-  border-radius: 50%;
-  background: rgba(37, 99, 235,.30);
-  filter: blur(60px);
-  pointer-events: none;
-}
+/* Stats */
+.lw-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.1);padding-top:28px;margin-bottom:36px;}
+.lw-stat{flex:1;padding:0 20px;}
+.lw-stat:first-child{padding-left:0;}
+.lw-stat:last-child{border-right:none;}
+.lw-stat-n{font-family:'Manrope',sans-serif;font-size:30px;font-weight:900;color:#fff;line-height:1;}
+.lw-stat-l{font-size:10.5px;font-weight:600;color:rgba(255,255,255,.4);margin-top:5px;text-transform:uppercase;letter-spacing:.6px;}
 
-.brand-panel-content { position: relative; z-index: 2; }
-.brand-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  background: rgba(30, 64, 175,.20);
-  color: var(--primary-light);
-  border: 1px solid rgba(30, 64, 175,.35);
-  padding: 6px 14px;
-  border-radius: 50px;
-  margin-bottom: 20px;
+/* Virtual card */
+.lw-vcard{
+  background:linear-gradient(135deg,rgba(30,58,138,.7) 0%,rgba(37,99,235,.55) 100%);
+  backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:16px;padding:20px 22px;
+  position:relative;overflow:hidden;
+  box-shadow:0 12px 32px rgba(0,0,0,.3);
 }
-.brand-panel h2 {
-  font-family: 'Manrope', sans-serif;
-  font-size: 32px;
-  font-weight: 800;
-  line-height: 1.2;
-  margin-bottom: 12px;
+.lw-vcard::before{
+  content:'';position:absolute;
+  width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.04);
+  top:-80px;right:-60px;
 }
-.brand-panel p {
-  font-size: 14.5px;
-  color: rgba(255,255,255,.70);
-  line-height: 1.6;
-  margin-bottom: 28px;
-}
+.lw-vc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+.vc-chip{width:32px;height:22px;border-radius:4px;background:linear-gradient(135deg,#fde68a,#d97706);}
+.vc-chip::after{content:'';display:block;margin:4px;border:1px solid rgba(0,0,0,.18);border-radius:2px;height:14px;}
+.vc-brand{font-size:9px;font-weight:800;letter-spacing:.8px;color:rgba(255,255,255,.6);text-align:right;}
+.vc-num{font-family:monospace;font-size:16px;letter-spacing:3px;color:#fff;margin-bottom:14px;}
+.vc-foot{display:flex;justify-content:space-between;align-items:center;}
+.vc-foot-info small{font-size:8px;text-transform:uppercase;color:rgba(255,255,255,.4);letter-spacing:.6px;display:block;margin-bottom:2px;}
+.vc-foot-info span{font-size:12px;font-weight:700;color:#fff;}
+.vc-visa{font-size:16px;font-weight:900;color:rgba(255,255,255,.7);letter-spacing:-1px;}
 
-/* Virtual Card Display */
-.v-card {
-  background: linear-gradient(135deg, #1e40af 0%, #2563eb 60%, #0f172a 100%);
-  border-radius: 16px;
-  padding: 24px;
-  color: #fff;
-  box-shadow: 0 16px 36px rgba(0,0,0,.35);
-  position: relative;
-  overflow: hidden;
-  margin-bottom: 32px;
-  border: 1px solid rgba(255,255,255,.15);
-}
-.v-card::before {
-  content: '';
-  position: absolute;
-  top: -50%; right: -50%;
-  width: 200%; height: 200%;
-  background: radial-gradient(circle, rgba(255,255,255,.15) 0%, transparent 60%);
-  pointer-events: none;
-}
-.v-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
-.v-card-chip {
-  width: 38px; height: 28px;
-  border-radius: 6px;
-  background: linear-gradient(135deg, #fef08a, #ca8a04);
-  position: relative;
-}
-.v-card-chip::after {
-  content: '';
-  position: absolute;
-  inset: 4px;
-  border: 1px solid rgba(0,0,0,.2);
-  border-radius: 3px;
-}
-.v-card-logo { font-size: 15px; font-weight: 800; letter-spacing: .5px; }
-.v-card-num { font-family: monospace; font-size: 17px; letter-spacing: 2.5px; margin-bottom: 18px; }
-.v-card-bottom { display: flex; justify-content: space-between; align-items: flex-end; font-size: 11px; text-transform: uppercase; color: rgba(255,255,255,.75); }
-.v-card-name { font-weight: 700; color: #fff; font-size: 13px; }
+/* trust badges */
+.lw-trust{display:flex;gap:16px;margin-top:20px;}
+.lw-trust-i{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:rgba(255,255,255,.45);}
+.lw-trust-i i{color:rgba(96,165,250,1);font-size:13px;}
 
-/* Features List */
-.brand-feats { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-.brand-feats li { display: flex; align-items: center; gap: 10px; font-size: 13px; color: rgba(255,255,255,.8); }
-.brand-feats i { color: var(--primary-light); font-size: 16px; flex-shrink: 0; }
-
-/* Right Form Panel */
-.form-panel {
-  padding: 48px 44px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+/* Right form half */
+.lw-form{
+  background:#fff;
+  padding:48px 40px;
+  display:flex;flex-direction:column;justify-content:center;
+  overflow-y:auto;
 }
-.form-panel-head { text-align: center; margin-bottom: 28px; }
-.form-panel-head img { height: 50px; width: auto; margin-bottom: 14px; }
-.form-panel-head h1 { font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; color: var(--txt); margin-bottom: 6px; }
-.form-panel-head p { font-size: 13.5px; color: var(--txt-muted); }
+.lf-head{margin-bottom:32px;}
+.lf-head h2{font-family:'Manrope',sans-serif;font-size:28px;font-weight:900;color:var(--txt);margin-bottom:6px;letter-spacing:-.5px;}
+.lf-head p{font-size:14px;color:var(--muted);}
 
-/* Inputs & Form */
-.form-group { margin-bottom: 20px; }
-.form-label { display: block; font-size: 13px; font-weight: 600; color: var(--txt); margin-bottom: 6px; }
-.input-wrap { position: relative; display: flex; align-items: center; }
-.input-wrap i.input-icon { position: absolute; left: 14px; color: #94a3b8; font-size: 16px; transition: color .2s; }
-.form-control {
-  width: 100%;
-  padding: 12px 14px 12px 42px;
-  font-size: 14px;
-  font-family: 'Inter', sans-serif;
-  color: var(--txt);
-  background: var(--bg-light);
-  border: 1.5px solid var(--border);
-  border-radius: 10px;
-  transition: all .2s ease;
+/* Alert */
+.alert{
+  display:flex;align-items:flex-start;gap:9px;
+  padding:12px 15px;border-radius:12px;
+  font-size:13px;font-weight:500;margin-bottom:18px;
+  animation:slideAlert .3s ease;
 }
-.form-control:focus {
-  outline: none;
-  background: #fff;
-  border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(30, 64, 175,.14);
+@keyframes slideAlert{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.alert.ok{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;}
+.alert.fail{background:#fef2f2;color:#991b1b;border:1px solid #fecaca;}
+.alert i{font-size:16px;flex-shrink:0;margin-top:1px;}
+
+/* Input groups */
+.fg{margin-bottom:18px;}
+.fg-lbl{display:block;font-size:11.5px;font-weight:700;color:var(--txt);margin-bottom:7px;text-transform:uppercase;letter-spacing:.4px;}
+.iw{position:relative;display:flex;align-items:center;}
+.iw .ii{position:absolute;left:14px;font-size:18px;color:#94a3b8;pointer-events:none;transition:color .2s;}
+.fc{
+  width:100%;padding:13px 44px;
+  font-size:14px;font-family:'Inter',sans-serif;
+  color:var(--txt);background:#f8fafc;
+  border:1.5px solid var(--border);border-radius:12px;
+  transition:all .2s;-webkit-appearance:none;
 }
-.form-control:focus + .input-icon,
-.input-wrap:focus-within i.input-icon { color: var(--primary); }
-
-.toggle-pwd {
-  position: absolute; right: 14px;
-  background: none; border: none;
-  color: #94a3b8; cursor: pointer;
-  font-size: 16px; transition: color .2s;
+.fc:focus{outline:none;background:#fff;border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,64,175,.1);}
+.iw:focus-within .ii{color:var(--blue);}
+.pw-toggle{
+  position:absolute;right:13px;background:none;border:none;
+  color:#94a3b8;cursor:pointer;font-size:17px;padding:4px;transition:color .2s;
 }
-.toggle-pwd:hover { color: var(--primary); }
+.pw-toggle:hover{color:var(--blue);}
+.et{color:var(--red);font-size:11.5px;margin-top:4px;font-weight:500;}
 
-.form-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; font-size: 13px; }
-.remember-label { display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--txt-muted); }
-.remember-label input { accent-color: var(--primary); width: 16px; height: 16px; cursor: pointer; }
-.forgot-link { color: var(--primary); text-decoration: none; font-weight: 600; transition: color .2s; }
-.forgot-link:hover { text-decoration: underline; color: var(--primary-dark); }
+.fm-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;}
+.rm-label{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);cursor:pointer;}
+.rm-label input{accent-color:var(--blue);width:15px;height:15px;}
+.fm-forgot{font-size:13px;font-weight:600;color:var(--blue);text-decoration:none;}
+.fm-forgot:hover{text-decoration:underline;}
 
-.btn-submit {
-  width: 100%;
-  padding: 13px 20px;
-  font-size: 14.5px;
-  font-weight: 700;
-  font-family: 'Inter', sans-serif;
-  color: #fff;
-  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  box-shadow: 0 4px 14px rgba(30, 64, 175,.30);
-  transition: all .25s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
+/* Sign in button */
+.btn-signin{
+  width:100%;padding:14px;
+  font-size:15px;font-weight:700;font-family:'Inter',sans-serif;
+  color:#fff;border:none;border-radius:12px;cursor:pointer;
+  background:linear-gradient(135deg,var(--blue-l),var(--blue-d));
+  box-shadow:0 4px 20px rgba(30,64,175,.35);
+  transition:all .25s;
+  display:flex;align-items:center;justify-content:center;gap:9px;
 }
-.btn-submit:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(30, 64, 175,.40);
+.btn-signin:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(30,64,175,.45);}
+.btn-signin:disabled{opacity:.7;cursor:not-allowed;transform:none;}
+.btn-spin{
+  display:none;width:16px;height:16px;
+  border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;
+  border-radius:50%;animation:spin .7s linear infinite;
 }
-.btn-submit:disabled { opacity: .7; cursor: not-allowed; transform: none; }
+@keyframes spin{to{transform:rotate(360deg)}}
 
-.error-txt { color: var(--error); font-size: 12px; margin-top: 4px; font-weight: 500; }
-
-.auth-footer-note {
-  text-align: center;
-  margin-top: 24px;
-  font-size: 13.5px;
-  color: var(--txt-muted);
+/* Security note */
+.sec-note{
+  display:flex;gap:10px;align-items:flex-start;
+  background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;
+  padding:13px 15px;margin-top:18px;
+  font-size:12px;color:var(--muted);line-height:1.6;
 }
-.auth-footer-note a { color: var(--primary); font-weight: 700; text-decoration: none; }
-.auth-footer-note a:hover { text-decoration: underline; }
+.sec-note i{color:var(--blue);font-size:17px;flex-shrink:0;margin-top:1px;}
+.sec-note strong{display:block;color:var(--txt);margin-bottom:2px;font-size:12.5px;}
 
-.security-box {
-  margin-top: 24px;
-  padding: 14px;
-  background: var(--bg-light);
-  border-radius: 10px;
-  border-left: 3px solid var(--primary);
-  font-size: 12px;
-  color: var(--txt-muted);
-}
-.security-box strong { color: var(--txt); display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.signup-row{text-align:center;margin-top:20px;font-size:13.5px;color:var(--muted);}
+.signup-row a{color:var(--blue);font-weight:700;text-decoration:none;}
+.signup-row a:hover{text-decoration:underline;}
 
-/* Page Spinner */
-.btn-spinner {
-  display: none;
-  width: 16px; height: 16px;
-  border: 2px solid rgba(255,255,255,.3);
-  border-top-color: #fff;
-  border-radius: 50%;
-  animation: spin .8s linear infinite;
-}
-@keyframes spin { to { transform: rotate(360deg); } }
-
-/* Footer */
-footer { text-align: center; padding: 16px; font-size: 12px; color: var(--txt-muted); border-top: 1px solid var(--border); background: var(--card-bg); }
-
-@media (max-width: 840px) {
-  .auth-card { grid-template-columns: 1fr; }
-  .brand-panel { display: none; }
-  .form-panel { padding: 36px 24px; }
+@media(max-width:860px){
+  html,body{overflow:auto;}
+  .login-wrap{grid-template-columns:1fr;margin:0;border-radius:0;box-shadow:none;}
+  .lw-brand{display:none;}
+  .lw-form{padding:36px 24px;min-height:100vh;}
 }
 </style>
 </head>
 <body>
 
-  <!-- Top Navigation Header -->
-  <header class="auth-header">
-    <a href="/" class="auth-header-logo">
-      <img src="{{ asset('home/asset/img/logo.png') }}" alt="Ironstar standard bnk">
+<div class="page-bg"></div>
+<div class="page-overlay"></div>
+<div class="particles">
+  <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+  <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+</div>
+
+<div class="login-wrap">
+
+  <!-- ══ LEFT BRAND PANEL ════════════════════════════════════ -->
+  <div class="lw-brand">
+    <a href="/" class="lw-logo">
+      <img src="{{ asset('home/asset/img/logo.png') }}" alt="Ironstar Standard Bank">
     </a>
-    <a href="{{ route('register') }}" class="auth-header-action">
-      <i class="ri-user-add-line"></i> Enroll / Open Account
-    </a>
-  </header>
 
-  <!-- Main Container -->
-  <main class="auth-wrapper">
-    <div class="auth-card">
-
-      <!-- Left Brand Showcase Panel -->
-      <div class="brand-panel">
-        <div class="brand-panel-content">
-          <span class="brand-badge"><i class="ri-shield-check-fill"></i> Bank-Grade Protection</span>
-          <h2>Secure Digital Banking Portal</h2>
-          <p>Access your accounts, initiate instant global transfers, and manage high-interest savings securely.</p>
-
-          <!-- Virtual Card -->
-          <div class="v-card">
-            <div class="v-card-top">
-              <div class="v-card-chip"></div>
-              <span class="v-card-logo">IRONSTAR STANDARD BANK</span>
-            </div>
-            <div class="v-card-num">•••• •••• •••• 4092</div>
-            <div class="v-card-bottom">
-              <div>
-                <span style="font-size:9px;display:block;opacity:.7">CARDHOLDER</span>
-                <span class="v-card-name">VALUED CLIENT</span>
-              </div>
-              <i class="ri-visa-line" style="font-size:24px;"></i>
-            </div>
-          </div>
-
-          <ul class="brand-feats">
-            <li><i class="ri-checkbox-circle-fill"></i> 256-Bit End-to-End SSL Encryption</li>
-            <li><i class="ri-checkbox-circle-fill"></i> Real-Time Global Wire Transfers</li>
-            <li><i class="ri-checkbox-circle-fill"></i> 24/7 Dedicated Support Desk</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Right Login Form Panel -->
-      <div class="form-panel">
-        <div class="form-panel-head">
-          <img src="{{ asset('home/asset/img/logo.png') }}" alt="Ironstar standard bnk">
-          <h1>Welcome Back</h1>
-          <p>Sign in to your online banking dashboard</p>
-        </div>
-
-        <div id="alert-area">
-          @if (session('status'))
-            <div role="status" style="margin-bottom:16px;padding:12px;border-radius:8px;background:#ecfdf5;color:#047857;font-size:13px;">
-              {{ session('status') }}
-            </div>
-          @endif
-        </div>
-
-        <form id="loginForm">
-          @csrf
-
-          <div class="form-group">
-            <label class="form-label" for="email">Online ID (Email or Phone)</label>
-            <div class="input-wrap">
-              <i class="ri-user-3-line input-icon"></i>
-              <input type="text" name="email" id="email" class="form-control" placeholder="Enter your email or phone" required autocomplete="username">
-            </div>
-            <div class="error-txt" id="error-email"></div>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="password">Password</label>
-            <div class="input-wrap">
-              <i class="ri-lock-2-line input-icon"></i>
-              <input type="password" name="password" id="password" class="form-control" placeholder="Enter your password" required autocomplete="current-password">
-              <button type="button" class="toggle-pwd" id="togglePasswordBtn" aria-label="Toggle password visibility">
-                <i class="far fa-eye"></i>
-              </button>
-            </div>
-            <div class="error-txt" id="error-password"></div>
-          </div>
-
-          <div class="form-meta">
-            <label class="remember-label">
-              <input type="checkbox" id="remember" name="remember">
-              <span>Remember me</span>
-            </label>
-            <a href="{{ route('password.request') }}" class="forgot-link">Forgot password?</a>
-          </div>
-
-          <button type="submit" class="btn-submit" id="loginButton">
-            <span class="btn-spinner" id="spinner"></span>
-            <i class="ri-login-box-line"></i> Sign In to Account
-          </button>
-
-          <div class="security-box">
-            <strong><i class="ri-shield-flash-line" style="color:var(--primary)"></i> Security Reminder</strong>
-            Never share your online banking password or PIN with anyone. Ironstar standard bnk will never ask for your password via phone or email.
-          </div>
-
-          <div class="auth-footer-note">
-            Don't have a banking account yet? <a href="{{ route('register') }}">Enroll Now</a>
-          </div>
-        </form>
-      </div>
-
+    <div class="lw-tagline">
+      <div class="lw-pill"><i class="ri-shield-check-fill"></i> Secured Banking</div>
+      <h1 class="lw-h1">Bank <em>Smarter.</em><br>Live Better.</h1>
+      <p class="lw-desc">Instant transfers, real-time insights and 24/7 support  all in one secure portal built for modern banking.</p>
     </div>
-  </main>
 
-  <footer>
-    <p>&copy; {{ date('Y') }} Ironstar standard bnk. All rights reserved. Encrypted &amp; Secure Digital Banking.</p>
-  </footer>
+    <div class="lw-stats">
+      <div class="lw-stat">
+        <div class="lw-stat-n">250K+</div>
+        <div class="lw-stat-l">Clients</div>
+      </div>
+      <div class="lw-stat" style="border-left:1px solid rgba(255,255,255,.1);">
+        <div class="lw-stat-n">50+</div>
+        <div class="lw-stat-l">Countries</div>
+      </div>
+      <div class="lw-stat" style="border-left:1px solid rgba(255,255,255,.1);">
+        <div class="lw-stat-n">$0</div>
+        <div class="lw-stat-l">Monthly Fee</div>
+      </div>
+    </div>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const form = document.getElementById('loginForm');
-      const alertArea = document.getElementById('alert-area');
-      const loginButton = document.getElementById('loginButton');
-      const spinner = document.getElementById('spinner');
-      const togglePasswordBtn = document.getElementById('togglePasswordBtn');
-      const passwordInput = document.getElementById('password');
+    <div class="lw-vcard">
+      <div class="lw-vc-top">
+        <div class="vc-chip"></div>
+        <span class="vc-brand">IRONSTAR STANDARD BANK</span>
+      </div>
+      <div class="vc-num">•••• &nbsp;•••• &nbsp;•••• &nbsp;4092</div>
+      <div class="vc-foot">
+        <div class="vc-foot-info">
+          <small>Cardholder</small>
+          <span>VALUED CLIENT</span>
+        </div>
+        <span class="vc-visa">VISA</span>
+      </div>
+    </div>
 
-      // Toggle password visibility
-      if(togglePasswordBtn) {
-        togglePasswordBtn.addEventListener('click', function() {
-          const icon = this.querySelector('i');
-          if (passwordInput.type === 'password') {
-            passwordInput.type = 'text';
-            icon.classList.remove('fa-eye');
-            icon.classList.add('fa-eye-slash');
-          } else {
-            passwordInput.type = 'password';
-            icon.classList.remove('fa-eye-slash');
-            icon.classList.add('fa-eye');
-          }
-        });
+    <div class="lw-trust">
+      <div class="lw-trust-i"><i class="ri-lock-2-fill"></i> SSL Encrypted</div>
+      <div class="lw-trust-i"><i class="ri-24-hours-fill"></i> 24/7 Support</div>
+      <div class="lw-trust-i"><i class="ri-global-fill"></i> Worldwide</div>
+    </div>
+  </div>
+
+  <!-- ══ RIGHT FORM PANEL ════════════════════════════════════ -->
+  <div class="lw-form">
+
+    <div class="lf-head">
+      <h2>Welcome Back 👋</h2>
+      <p>Sign in to your Ironstar Standard Bank account</p>
+    </div>
+
+    <div id="alertBox">
+      @if(session('status'))
+        <div class="alert ok">
+          <i class="ri-checkbox-circle-fill"></i>
+          <span>{{ session('status') }}</span>
+        </div>
+      @endif
+    </div>
+
+    <form id="loginForm" novalidate>
+      @csrf
+
+      <div class="fg">
+        <label class="fg-lbl" for="email">Email or Phone Number</label>
+        <div class="iw">
+          <i class="ri-user-3-line ii"></i>
+          <input type="text" id="email" name="email" class="fc"
+            placeholder="Enter your email or phone" required autocomplete="username">
+        </div>
+        <div class="et" id="e-email"></div>
+      </div>
+
+      <div class="fg">
+        <label class="fg-lbl" for="password">Password</label>
+        <div class="iw">
+          <i class="ri-lock-2-line ii"></i>
+          <input type="password" id="password" name="password" class="fc"
+            placeholder="Enter your password" required autocomplete="current-password">
+          <button type="button" class="pw-toggle" id="pwToggle">
+            <i class="ri-eye-line" id="pwIcon"></i>
+          </button>
+        </div>
+        <div class="et" id="e-password"></div>
+      </div>
+
+      <div class="fm-row">
+        <label class="rm-label">
+          <input type="checkbox" id="remember" name="remember">
+          <span>Keep me signed in</span>
+        </label>
+        <a href="{{ route('password.request') }}" class="fm-forgot">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn-signin" id="signBtn">
+        <span class="btn-spin" id="signSpin"></span>
+        <i class="ri-login-box-line" id="signIcon"></i>
+        Access My Account
+      </button>
+
+      <div class="sec-note">
+        <i class="ri-shield-flash-fill"></i>
+        <div>
+          <strong>Your security matters</strong>
+          We will never ask for your password via phone or email. Never share your credentials with anyone.
+        </div>
+      </div>
+
+      <div class="signup-row">
+        New to Ironstar Standard Bank?
+        <a href="{{ route('register') }}">Open a Free Account</a>
+      </div>
+    </form>
+  </div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const form    = document.getElementById('loginForm');
+  const alertBox = document.getElementById('alertBox');
+  const btn     = document.getElementById('signBtn');
+  const spin    = document.getElementById('signSpin');
+  const icon    = document.getElementById('signIcon');
+  const pwToggle = document.getElementById('pwToggle');
+  const pwIcon  = document.getElementById('pwIcon');
+  const pwInput = document.getElementById('password');
+
+  const saved = localStorage.getItem('isbEmail');
+  if (saved) { document.getElementById('email').value = saved; document.getElementById('remember').checked = true; }
+
+  pwToggle.addEventListener('click', () => {
+    const show = pwInput.type === 'password';
+    pwInput.type = show ? 'text' : 'password';
+    pwIcon.className = show ? 'ri-eye-off-line' : 'ri-eye-line';
+  });
+
+  function showAlert(type, msg) {
+    const cls = type === 'ok' ? 'ok' : 'fail';
+    const ic  = type === 'ok' ? 'ri-checkbox-circle-fill' : 'ri-error-warning-fill';
+    alertBox.innerHTML = `<div class="alert ${cls}"><i class="${ic}"></i><span>${msg}</span></div>`;
+  }
+  function setLoading(on) {
+    btn.disabled = on;
+    spin.style.display = on ? 'inline-block' : 'none';
+    icon.style.display = on ? 'none' : 'inline';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('e-email').textContent    = '';
+    document.getElementById('e-password').textContent = '';
+    alertBox.innerHTML = '';
+
+    const emailVal = document.getElementById('email').value.trim();
+    const pwVal    = pwInput.value;
+    if (!emailVal) { document.getElementById('e-email').textContent = 'Email or phone is required.'; return; }
+    if (!pwVal)    { document.getElementById('e-password').textContent = 'Password is required.'; return; }
+
+    setLoading(true);
+    fetch("{{ route('login') }}", {
+      method: 'POST',
+      headers: { 'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content, 'Accept': 'application/json' },
+      body: new FormData(form)
+    })
+    .then(r => { if (!r.ok) throw r; return r.json(); })
+    .then(data => {
+      if (data.success) {
+        if (document.getElementById('remember').checked) localStorage.setItem('isbEmail', emailVal);
+        else localStorage.removeItem('isbEmail');
+        showAlert('ok', data.message || 'Login successful. Redirecting…');
+        setTimeout(() => { window.location.href = data.redirect; }, 700);
+      } else {
+        showAlert('fail', data.message || 'Invalid credentials. Please try again.');
+        if (data.errors) {
+          if (data.errors.email)    document.getElementById('e-email').textContent    = data.errors.email[0];
+          if (data.errors.password) document.getElementById('e-password').textContent = data.errors.password[0];
+        }
+        setLoading(false);
       }
-
-      // Check remembered email
-      if (localStorage.getItem('rememberedEmail')) {
-        document.getElementById('email').value = localStorage.getItem('rememberedEmail');
-        document.getElementById('remember').checked = true;
-      }
-
-      // AJAX form submission
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const formData = new FormData(form);
-        const csrfToken = document.querySelector('meta[name="csrf-token"]').content;
-
-        loginButton.disabled = true;
-        spinner.style.display = 'inline-block';
-
-        document.getElementById('error-email').textContent = '';
-        document.getElementById('error-password').textContent = '';
-        alertArea.innerHTML = '';
-
-        fetch("{{ route('login') }}", {
-          method: 'POST',
-          headers: {
-            'X-CSRF-TOKEN': csrfToken,
-            'Accept': 'application/json',
-          },
-          body: formData
-        })
-        .then(response => {
-          if (!response.ok) {
-            throw response;
-          }
-          return response.json();
-        })
-        .then(data => {
-          if (data.success) {
-            if (document.getElementById('remember').checked) {
-              localStorage.setItem('rememberedEmail', document.getElementById('email').value);
-            } else {
-              localStorage.removeItem('rememberedEmail');
-            }
-
-            alertArea.innerHTML = `
-              <div style="padding: 12px; border-radius: 10px; background-color: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 18px;">
-                <i class="ri-checkbox-circle-fill" style="font-size: 16px;"></i>
-                ${data.message}
-              </div>
-            `;
-
-            setTimeout(() => {
-              window.location.href = data.redirect;
-            }, 800);
-          } else {
-            alertArea.innerHTML = `
-              <div style="padding: 12px; border-radius: 10px; background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 18px;">
-                <i class="ri-error-warning-fill" style="font-size: 16px;"></i>
-                ${data.message}
-              </div>
-            `;
-
-            if (data.errors) {
-              if (data.errors.email) {
-                document.getElementById('error-email').textContent = data.errors.email[0];
-              }
-              if (data.errors.password) {
-                document.getElementById('error-password').textContent = data.errors.password[0];
-              }
-            }
-          }
-        })
-        .catch(async (error) => {
-          let errorMessage = 'An unexpected error occurred. Please try again.';
-          try {
-            const errorData = await error.json();
-            if (errorData.message) {
-              errorMessage = errorData.message;
-            }
-          } catch (e) {
-            console.error('Error parsing error response:', e);
-          }
-
-          alertArea.innerHTML = `
-            <div style="padding: 12px; border-radius: 10px; background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 18px;">
-              <i class="ri-error-warning-fill" style="font-size: 16px;"></i>
-              ${errorMessage}
-            </div>
-          `;
-        })
-        .finally(() => {
-          loginButton.disabled = false;
-          spinner.style.display = 'none';
-        });
-      });
-
-      document.getElementById('email').focus();
+    })
+    .catch(async err => {
+      let msg = 'An unexpected error occurred. Please try again.';
+      try { const d = await err.json(); if (d.message) msg = d.message; } catch(_){}
+      showAlert('fail', msg);
+      setLoading(false);
     });
-  </script>
+  });
+
+  document.getElementById('email').focus();
+});
+</script>
 </body>
 </html>
