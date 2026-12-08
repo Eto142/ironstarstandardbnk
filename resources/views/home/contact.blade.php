@@ -23,7 +23,7 @@
           <div class="bk-fi-icon"><i class="ri-mail-line"></i></div>
           <div>
             <h4>Email Support</h4>
-            <p><a href="mailto:support@ironstarstandardbnk" style="color:var(--blue);font-weight:600">support@ironstarstandardbnk</a></p>
+            <p><a href="mailto:support@ironstarstandardbnk.com" style="color:var(--blue);font-weight:600">support@ironstarstandardbnk.com</a></p>
           </div>
         </div>
 

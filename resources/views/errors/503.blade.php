@@ -16,5 +16,5 @@ We're performing scheduled maintenance to improve your banking experience. We'll
 
 @section('actions')
 <a href="javascript:location.reload()" class="err-btn err-btn--fill"><i class="ri-refresh-line"></i> Check Again</a>
-<a href="mailto:support@ironstarstandardbnk" class="err-btn err-btn--ghost"><i class="ri-mail-line"></i> Contact Support</a>
+<a href="mailto:support@ironstarstandardbnk.com" class="err-btn err-btn--ghost"><i class="ri-mail-line"></i> Contact Support</a>
 @endsection

@@ -37,7 +37,7 @@
       <p>Ironstar standard bnk reserves the right to amend or update these Terms of Service at any time. Updated terms will be published on this page and take effect upon posting.</p>
 
       <h2>8. Contact Us</h2>
-      <p>If you have any questions regarding these Terms of Service, please contact our support team at <a href="mailto:support@ironstarstandardbnk" style="color:var(--blue);font-weight:600">support@ironstarstandardbnk</a> or visit our <a href="{{ url('contact') }}" style="color:var(--blue)">Contact Page</a>.</p>
+      <p>If you have any questions regarding these Terms of Service, please contact our support team at <a href="mailto:support@ironstarstandardbnk.com" style="color:var(--blue);font-weight:600">support@ironstarstandardbnk.com</a> or visit our <a href="{{ url('contact') }}" style="color:var(--blue)">Contact Page</a>.</p>
 
     </div>
   </div>
