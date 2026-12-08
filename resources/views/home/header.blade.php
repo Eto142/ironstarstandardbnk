@@ -53,7 +53,7 @@
   <div class="bk-wrap">
     <div class="bk-topbar-inner">
       <div class="bk-topbar-l">
-        <a href="mailto:support@topsaverstbc.com"><i class="ri-mail-line"></i> support@topsaverstbc.com</a>
+        <a href="mailto:support@ironstarstandardbnk"><i class="ri-mail-line"></i> support@ironstarstandardbnk</a>
         <span class="bk-topbar-sep"></span>
         <span><i class="ri-shield-check-line"></i> 256-Bit Encrypted Banking</span>
       </div>
@@ -115,7 +115,7 @@
     <a href="{{ route('register') }}" class="bk-btn bk-btn--fill bk-btn--block">Open Account</a>
   </div>
   <div class="bk-drawer-info">
-    <p><i class="ri-mail-line"></i> support@topsaverstbc.com</p>
+    <p><i class="ri-mail-line"></i> support@ironstarstandardbnk</p>
   </div>
 </div>
 

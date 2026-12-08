@@ -42,7 +42,7 @@
         <h4>Get in Touch</h4>
         <div class="bk-footer-contact-item">
           <i class="ri-mail-line"></i>
-          <div><small>Email Support</small><p><a href="mailto:support@topsaverstbc.com">support@topsaverstbc.com</a></p></div>
+          <div><small>Email Support</small><p><a href="mailto:support@ironstarstandardbnk">support@ironstarstandardbnk</a></p></div>
         </div>
         <div class="bk-footer-contact-item">
           <i class="ri-shield-check-line"></i>

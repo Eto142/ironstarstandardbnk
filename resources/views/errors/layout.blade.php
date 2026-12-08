@@ -557,7 +557,7 @@ body {
 <!-- Footer -->
 <footer class="err-footer">
   <p>&copy; {{ date('Y') }} Ironstar standard bnk. All rights reserved.</p>
-  <a href="mailto:support@topsaverstbc.com"><i class="ri-mail-line"></i> Contact Support</a>
+  <a href="mailto:support@ironstarstandardbnk"><i class="ri-mail-line"></i> Contact Support</a>
 </footer>
 
 </body>

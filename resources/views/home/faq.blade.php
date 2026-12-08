@@ -40,7 +40,7 @@
       <div class="bk-acc-item sr">
         <button class="bk-acc-btn">What are your support hours? <i class="ri-add-line"></i></button>
         <div class="bk-acc-body">
-          <p>Our online portal and digital banking services operate 24 hours a day, 7 days a week. Our customer support team is continuously available via email at support@topsaverstbc.com.</p>
+          <p>Our online portal and digital banking services operate 24 hours a day, 7 days a week. Our customer support team is continuously available via email at support@ironstarstandardbnk.</p>
         </div>
       </div>
     </div>
