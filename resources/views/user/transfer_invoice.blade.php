@@ -18,7 +18,7 @@
                                 <p class="text-white-50 font-monospace small mb-0">Ref #: {{ $item->transaction_ref }}</p>
                             </div>
                             <div class="text-end">
-                                <h4 class="fw-extrabold text-white font-manrope mb-0">TOP SAVER TRUST</h4>
+                                <h4 class="fw-extrabold text-white font-manrope mb-0">iron Star Standard Bank</h4>
                                 <span class="text-white-50 small">International Wire Department</span>
                             </div>
                         </div>

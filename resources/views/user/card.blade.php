@@ -53,7 +53,7 @@
 
                         <div class="d-flex justify-content-between align-items-center position-relative z-1 mb-4">
                             <div class="d-flex align-items-center gap-2">
-                                <span class="fw-extrabold font-manrope text-white tracking-wider" style="font-size: 1.1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">TOP SAVER TRUST</span>
+                                <span class="fw-extrabold font-manrope text-white tracking-wider" style="font-size: 1.1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">iron Star Standard Bank</span>
                             </div>
                             <i class="fab fa-cc-mastercard text-white fs-1 opacity-90"></i>
                         </div>
