@@ -396,6 +396,16 @@
                                                     <i class="bi bi-x"></i> Decline
                                                 </button>
                                             </form>
+
+                                            <!-- Delete Button -->
+                                            <form action="{{ route('admin.transaction.delete', $transaction->id) }}" method="POST"
+                                                  onsubmit="return confirm('Delete this transaction and all related records? This cannot be undone.');">
+                                                @csrf
+                                                @method('DELETE')
+                                                <button type="submit" class="btn btn-dark btn-sm d-flex align-items-center gap-1">
+                                                    <i class="bi bi-trash"></i> Delete
+                                                </button>
+                                            </form>
                                         </div>
                                     </td>
                                 </tr>

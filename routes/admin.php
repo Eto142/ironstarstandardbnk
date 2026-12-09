@@ -80,6 +80,7 @@ Route::middleware(['web'])->prefix('admin')->name('admin.')->group(function () {
         Route::post('approve-transaction/{id}', [TransactionController::class, 'approveTransaction'])->name('transaction.approve');
         Route::post('decline-transaction/{id}', [TransactionController::class, 'declineTransaction'])->name('transaction.decline');
         Route::post('update-transaction-date/{id}', [TransactionController::class, 'updateTransactionDate'])->name('transaction.updateDate');
+        Route::delete('delete-transaction/{id}', [TransactionController::class, 'deleteTransaction'])->name('transaction.delete');
         Route::post('add-transaction/{id}', [ManageUserController::class, 'addTransaction'])->name('add.transaction');
 
         // ── Transfers ─────────────────────────────────────────────────

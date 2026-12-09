@@ -4,6 +4,10 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Transaction;
+use App\Models\Credit;
+use App\Models\Debit;
+use App\Models\Transfer;
+use App\Models\Deposit;
 use Illuminate\Http\Request;
 use App\Mail\approveTransactionEmail;
 use App\Mail\declineTransactionEmail;
@@ -114,6 +118,32 @@ class TransactionController extends Controller
 
          return back()->with('status', 'Transaction declined successfully.');
         // return redirect()->back()->with('success', 'Transaction declined successfully.');
+    }
+
+    /**
+     * Delete a transaction and its related Credit/Debit/Transfer/Deposit record.
+     */
+    public function deleteTransaction($id)
+    {
+        $transaction = Transaction::findOrFail($id);
+
+        $relatedId  = $transaction->transaction_id;
+        $type       = $transaction->transaction_type;
+
+        // Delete the sibling record that this transaction entry points to
+        if ($type === 'Credit') {
+            Credit::where('id', $relatedId)->delete();
+        } elseif ($type === 'Debit') {
+            Debit::where('id', $relatedId)->delete();
+        } elseif ($type === 'Transfer') {
+            Transfer::where('id', $relatedId)->delete();
+        } elseif ($type === 'Deposit') {
+            Deposit::where('id', $relatedId)->forceDelete(); // deposits use softDeletes
+        }
+
+        $transaction->delete();
+
+        return back()->with('status', 'Transaction deleted successfully.');
     }
 
 
