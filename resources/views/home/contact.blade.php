@@ -55,20 +55,26 @@
           @if(session('error'))
             <div class="bk-alert bk-alert--error">{{ session('error') }}</div>
           @endif
+          @if($errors->any())
+            <div class="bk-alert bk-alert--error">Please correct the highlighted fields and try again.</div>
+          @endif
 
-          <form method="POST" action="{{ url('contact') }}">
+          <form method="POST" action="{{ route('contact.store') }}">
             @csrf
             <div class="bk-form-group">
               <label for="email">Your Email Address</label>
-              <input type="email" name="email" id="email" class="bk-input" placeholder="name@example.com" required>
+              <input type="email" name="email" id="email" class="bk-input" value="{{ old('email') }}" placeholder="name@example.com" required>
+              @error('email')<small class="bk-alert--error">{{ $message }}</small>@enderror
             </div>
             <div class="bk-form-group">
               <label for="subject">Subject</label>
-              <input type="text" name="subject" id="subject" class="bk-input" placeholder="Account inquiry, transfer, etc." required>
+              <input type="text" name="subject" id="subject" class="bk-input" value="{{ old('subject') }}" placeholder="Account inquiry, transfer, etc." required>
+              @error('subject')<small class="bk-alert--error">{{ $message }}</small>@enderror
             </div>
             <div class="bk-form-group">
               <label for="message">Message Details</label>
-              <textarea name="message" id="message" class="bk-input" placeholder="Type your message here..." required></textarea>
+              <textarea name="message" id="message" class="bk-input" placeholder="Type your message here..." required>{{ old('message') }}</textarea>
+              @error('message')<small class="bk-alert--error">{{ $message }}</small>@enderror
             </div>
             <button type="submit" class="bk-btn bk-btn--fill" style="width:100%;justify-content:center;padding:12px 20px">Send Message <i class="ri-send-plane-line"></i></button>
           </form>

@@ -5,6 +5,7 @@ use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\Auth\ResetPasswordController;
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\User\BillController;
 use App\Http\Controllers\User\CardController;
@@ -56,7 +57,8 @@ Route::get('/about', function () {
 });
 Route::get('/contact', function () {
     return view('home.contact');
-});
+})->name('contact');
+Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
 
 Route::get('/faq', function () {
     return view('home.faq');
