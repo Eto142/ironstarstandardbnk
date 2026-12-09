@@ -315,6 +315,30 @@ select.fc{
 </head>
 <body>
 
+<!-- GTranslate Wrapper -->
+<div class="gtranslate_wrapper"></div>
+<script>
+  window.gtranslateSettings = {
+    default_language: "en",
+    detect_browser_language: true,
+    wrapper_selector: ".gtranslate_wrapper",
+    alt_flags: {
+      pt: "brazil",
+      es: "colombia",
+      fr: "quebec"
+    }
+  };
+</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+<style>
+  .gtranslate_wrapper {
+    position: fixed !important;
+    top: 80px !important;
+    right: 20px !important;
+    z-index: 9999 !important;
+  }
+</style>
+
 <!-- ══ NAVBAR ═══════════════════════════════════════════════════ -->
 <nav class="rg-nav">
   <a href="/" class="rg-nav-logo">
